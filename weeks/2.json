@@ -20,7 +20,7 @@
     "Heat the rest of the oil in a large frying pan over a high heat. Fry the chicken for 6 to 8 minutes until cooked through and golden. Set aside.",
     "In the same pan, fry the peppers and onion for 5 to 6 minutes until soft.",
     "Return the chicken to the pan with a splash of water and stir for 2 minutes.",
-    "Warm the wraps in foil in a 180°C oven for 8 minutes, or microwave them as the pack says.",
+    "Warm the wraps in the microwave as the pack says.",
     "Serve with the soured cream and cheese for everyone to build their own."
    ],
    "tip": "Kids' tip: Let the kids pick their own fillings. Keep the chilli-spiced chicken on one side for anyone who wants it milder."
@@ -90,7 +90,7 @@
    "name": "Tomato, spinach and mozzarella gnocchi bake",
    "info": "30 min · Serves 4",
    "ingredients": [
-    "500g gnocchi (your packet)",
+    "500g fresh gnocchi",
     "1 tbsp oil",
     "400g tin finely chopped tomatoes",
     "1 tsp dried mixed herbs",
@@ -391,6 +391,18 @@
    "name": "Ground black pepper 48g",
    "note": "",
    "price": 1.45,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Fresh gnocchi 500g",
+   "note": "Gnocchi bake",
+   "price": 2.25,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Dried mixed herbs",
+   "note": "Gnocchi bake",
+   "price": 1.1,
    "aisle": "Cupboard"
   }
  ],
