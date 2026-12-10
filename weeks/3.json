@@ -243,21 +243,21 @@
    "aisle": "Fruit & veg"
   },
   {
-   "name": "Brown onions 3 pack",
-   "note": "Bolognese",
-   "price": 0.95,
+   "name": "Brown onion x 1 (loose)",
+   "note": "Bolognese. Approx. price, sold by weight",
+   "price": 0.15,
    "aisle": "Fruit & veg"
   },
   {
-   "name": "Garlic 4 pack",
-   "note": "Pasta and bolognese",
-   "price": 0.87,
+   "name": "Garlic bulb x 1",
+   "note": "Pasta and bolognese (4 cloves)",
+   "price": 0.22,
    "aisle": "Fruit & veg"
   },
   {
-   "name": "Carrots 1kg",
-   "note": "Bolognese",
-   "price": 0.69,
+   "name": "Carrot x 1 (loose)",
+   "note": "Bolognese. Approx. price, sold by weight",
+   "price": 0.1,
    "aisle": "Fruit & veg"
   },
   {
