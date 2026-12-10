@@ -16,9 +16,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system
 header{padding:24px 0 8px}
 h1{margin:0;font-weight:800;font-size:clamp(32px,7vw,44px);line-height:1.05;letter-spacing:-.02em}
 .sub{margin:6px 0 0;color:var(--muted);font-size:15px}
-.tabs{display:flex;gap:8px;margin-top:14px}
-.tabs button{flex:1;font:700 16px Figtree,system-ui,sans-serif;min-height:46px;border-radius:23px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
-.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.meals{margin-top:18px}
+.meals h2{margin-bottom:4px}
+.meals .card{margin-top:10px}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line)}
 .stats{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
 .count{font-weight:800;font-size:20px}
@@ -76,13 +76,13 @@ ul.items{list-style:none;margin:4px 0 0;padding:0}
 <header>
 <h1>Shopping list</h1>
 <p class="sub">Shared with the family. Anyone with this link can add, tick and remove items.</p>
-<div class="tabs" role="tablist">
-<button type="button" role="tab" id="tabList" aria-selected="true" aria-controls="listView">List</button>
-<button type="button" role="tab" id="tabMeals" aria-selected="false" aria-controls="mealsView">This week's meals</button>
-</div>
 </header>
 
-<div id="listView" role="tabpanel" aria-labelledby="tabList">
+<section class="meals" id="mealsView" aria-labelledby="mealsTitle">
+<h2 id="mealsTitle">This week's meals<span>Tap a meal for the recipe</span></h2>
+<div id="meals"></div>
+</section>
+<div id="listView">
 <div class="bar">
 <div class="stats"><span class="count" id="count">Loading…</span><span class="left">Still to get: <b id="left">£0.00</b> of <b id="total">£0.00</b></span></div>
 <div class="track" aria-hidden="true"><div class="fill" id="fill"></div></div>
@@ -105,10 +105,6 @@ ul.items{list-style:none;margin:4px 0 0;padding:0}
 <div id="list"></div>
 </div>
 
-<div id="mealsView" role="tabpanel" aria-labelledby="tabMeals" hidden>
-<p class="sub" id="mealsTitle"></p>
-<div id="meals"></div>
-</div>
 
 <p class="foot">Prices are approximate and can differ in store. Changes show for everyone using this link.</p>
 </div>
@@ -128,14 +124,6 @@ let items=[],week=null,lastWeek=null,sb=null,loaded=false;
 
 $("iAisle").innerHTML=AISLES.map(a=>`<option>${esc(a)}</option>`).join("");
 
-// Tabs
-function showTab(meals){
-  $("tabList").setAttribute("aria-selected",!meals);
-  $("tabMeals").setAttribute("aria-selected",meals);
-  $("listView").hidden=meals;$("mealsView").hidden=!meals;
-}
-$("tabList").onclick=()=>showTab(false);
-$("tabMeals").onclick=()=>showTab(true);
 
 function render(){
   let n=0,total=0,left=0;
@@ -164,7 +152,7 @@ function renderBanner(){
 
 function renderMeals(){
   if(!week||!Array.isArray(week.meals)){$("meals").innerHTML='<p class="sub">No meals planned yet.</p>';return}
-  $("mealsTitle").textContent=week.title||"";
+  $("mealsTitle").firstChild.textContent=(week.title||"This week's meals");
   $("meals").innerHTML=week.meals.map(m=>`<details class="card"><summary><b>${esc(m.name)}</b><span>${esc(m.info)}</span></summary><div class="body">
 <h3>You'll need</h3><ul>${(m.ingredients||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
 <h3>Method</h3><ol>${(m.method||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ol>
