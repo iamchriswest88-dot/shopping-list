@@ -1,113 +1,118 @@
 {
- "week": "2026-12-week2",
- "title": "Week 2 dinners",
+ "week": "2026-12-week3",
+ "title": "Week 3 dinners",
  "meals": [
   {
-   "name": "Chicken fajitas",
-   "info": "30 min · Serves 4",
+   "name": "Creamy chicken and broccoli pasta",
+   "info": "25 min · Serves 4",
    "ingredients": [
-    "600g chicken breast fillets, sliced into strips",
-    "2 peppers, sliced",
-    "1 white onion, sliced",
-    "1 sachet fajita seasoning (30g)",
-    "8 plain tortilla wraps",
-    "300ml soured cream, about half the pot",
-    "100g grated mature cheddar",
-    "1 tbsp oil"
+    "500g chicken breast (half the 1kg pack), diced",
+    "350g penne",
+    "1 head broccoli, cut into small florets",
+    "2 garlic cloves, crushed",
+    "250g light soft cheese",
+    "50g grated mature cheddar",
+    "1 tbsp oil, salt and pepper"
    ],
    "method": [
-    "Toss the chicken strips with the fajita seasoning and half the oil.",
-    "Heat the rest of the oil in a large frying pan over a high heat. Fry the chicken for 6 to 8 minutes until cooked through and golden. Set aside.",
-    "In the same pan, fry the peppers and onion for 5 to 6 minutes until soft.",
-    "Return the chicken to the pan with a splash of water and stir for 2 minutes.",
-    "Warm the wraps in foil in a 180°C oven for 8 minutes, or microwave them as the pack says.",
-    "Serve with the soured cream and cheese for everyone to build their own."
+    "Cook the penne in a large pan of salted boiling water for 10 to 12 minutes. Add the broccoli for the last 4 minutes.",
+    "Meanwhile, heat the oil in a large frying pan over a medium-high heat. Fry the chicken for 6 to 8 minutes until golden and cooked through. Add the garlic for the last minute.",
+    "Scoop out a mugful of the pasta water, then drain the pasta and broccoli.",
+    "Turn the heat down under the chicken. Stir in the soft cheese and about 150ml of the pasta water until you have a smooth sauce.",
+    "Tip in the pasta, broccoli and cheddar and toss together. Season and serve."
    ],
-   "tip": "Kids' tip: Let the kids pick their own fillings. Keep the chilli-spiced chicken on one side for anyone who wants it milder."
+   "tip": "Kids' tip: Keep a few plain pieces of chicken and pasta aside before adding the sauce for anyone who prefers it simple."
   },
   {
-   "name": "Sausage and potato traybake",
-   "info": "40 min · Serves 4",
+   "name": "Spaghetti bolognese",
+   "info": "35 min · Serves 4",
    "ingredients": [
-    "12 pork sausages (681g pack)",
-    "750g Cornish new potatoes, halved",
-    "1 pepper, chunked",
-    "1 white onion, cut into wedges",
+    "500g beef mince (12% fat)",
+    "1 onion, finely chopped",
+    "1 carrot, finely grated",
+    "2 garlic cloves, crushed",
+    "400g tin chopped tomatoes",
+    "2 tbsp tomato puree",
+    "1 beef stock cube",
+    "1 tsp dried mixed herbs",
+    "400g spaghetti",
+    "Grated cheddar to serve",
+    "1 tbsp oil, salt and pepper"
+   ],
+   "method": [
+    "Heat the oil in a large pan over a medium heat. Fry the onion and carrot for 5 minutes until soft. Add the garlic for 1 minute.",
+    "Turn the heat up, add the mince and cook for 5 to 6 minutes, breaking it up, until browned all over.",
+    "Stir in the chopped tomatoes, tomato puree, herbs, and the stock cube crumbled into 150ml boiling water.",
+    "Simmer gently for 20 minutes, stirring now and then, until thick. Season to taste.",
+    "Meanwhile, cook the spaghetti in salted boiling water for 10 minutes, then drain.",
+    "Serve the sauce over the spaghetti with grated cheese."
+   ],
+   "tip": "Kids' tip: The grated carrot melts into the sauce, so it's an easy way to add veg. Leftover sauce freezes well."
+  },
+  {
+   "name": "Chicken katsu curry with rice",
+   "info": "35 min · Serves 4",
+   "ingredients": [
+    "500g chicken breast (the other half of the 1kg pack)",
+    "2 tbsp plain flour",
+    "1 egg, beaten",
+    "100g panko breadcrumbs",
+    "340g jar katsu curry sauce",
+    "2 packets microwave basmati rice",
+    "Half a cucumber, sliced",
+    "2 tbsp oil"
+   ],
+   "method": [
+    "Heat the oven to 200°C (180°C fan). Line a baking tray and brush it with 1 tbsp oil.",
+    "Slice each chicken breast in half horizontally to make thinner fillets.",
+    "Put the flour, egg and panko in three shallow bowls. Coat each fillet in flour, then egg, then panko.",
+    "Lay the chicken on the tray, drizzle with the rest of the oil and bake for 20 to 25 minutes, turning once, until golden and cooked through (75°C in the middle).",
+    "Warm the katsu sauce in a small pan. Microwave the rice as the packets say.",
+    "Slice the chicken and serve on the rice with the sauce and cucumber."
+   ],
+   "tip": "Kids' tip: Serve the sauce in a little bowl on the side so the crispy chicken can be dipped."
+  },
+  {
+   "name": "Flatbread pizzas with salad",
+   "info": "25 min · Serves 4",
+   "ingredients": [
+    "4 plain naan breads",
+    "200ml passata",
+    "1 tsp dried mixed herbs",
+    "250g grated mozzarella",
+    "120g wafer thin ham, torn",
+    "198g tin sweetcorn, drained",
+    "90g bag mixed leaf salad",
+    "Half a cucumber, sliced"
+   ],
+   "method": [
+    "Heat the oven to 220°C (200°C fan).",
+    "Mix the passata with the herbs and spread it thinly over the naan breads.",
+    "Scatter over the mozzarella, ham and sweetcorn.",
+    "Put the naans on baking trays and bake for 8 to 10 minutes until the cheese is melted and bubbling.",
+    "Slice and serve with the salad and cucumber."
+   ],
+   "tip": "Kids' tip: Let the kids put their own toppings on. It's a good one for a Friday night."
+  },
+  {
+   "name": "Salmon, potato and green bean traybake",
+   "info": "35 min · Serves 4",
+   "ingredients": [
+    "4 skin on salmon fillets",
+    "750g baby potatoes, halved",
+    "200g fine green beans, trimmed",
+    "1 lemon",
+    "1 tsp dried mixed herbs",
     "2 tbsp oil, salt and pepper"
    ],
    "method": [
     "Heat the oven to 200°C (180°C fan).",
-    "Toss the potatoes with 1 tbsp oil, salt and pepper. Spread on a large tray and roast for 15 minutes.",
-    "Add the sausages, pepper and onion to the tray with the rest of the oil. Turn everything to coat.",
-    "Roast for 25 to 30 minutes, turning once halfway, until the sausages are cooked through and the potatoes are golden.",
-    "Check the sausages reach 75°C in the middle before serving."
+    "Toss the potatoes with 1 tbsp oil and a pinch of salt on a large tray. Roast for 20 minutes.",
+    "Add the green beans to the tray and turn them in the oil. Nestle the salmon fillets in among the vegetables, skin side down.",
+    "Drizzle the salmon with the rest of the oil, sprinkle with the herbs, zest over half the lemon and add a few lemon slices.",
+    "Roast for 12 to 15 minutes until the salmon flakes easily. Squeeze over some lemon juice and serve."
    ],
-   "tip": "Kids' tip: Put the potatoes and sausages on a plate for each child so they can pick out what they like first."
-  },
-  {
-   "name": "Honey soy chicken with rice and stir-fry veg",
-   "info": "30 min · Serves 4",
-   "ingredients": [
-    "600g chicken breast fillets, sliced into strips",
-    "3 tbsp honey",
-    "3 tbsp light soy sauce",
-    "250g frozen stir-fry vegetable mix (half a 500g bag)",
-    "2 packets microwave basmati rice",
-    "1 tbsp oil"
-   ],
-   "method": [
-    "Mix the honey and soy sauce in a small bowl. Put half aside for the sauce, and toss the chicken strips in the rest. Leave for 10 minutes.",
-    "Heat the oil in a frying pan over a medium-high heat. Fry the chicken for 6 to 8 minutes until golden and cooked through.",
-    "Pour in the reserved honey and soy mixture and bubble for 2 minutes, stirring, until sticky.",
-    "Meanwhile, stir-fry the frozen vegetables in a separate pan for 5 minutes until hot and tender.",
-    "Microwave the rice as the packets say.",
-    "Serve the chicken over the rice with the vegetables on the side."
-   ],
-   "tip": "Kids' tip: The glaze is sweet, so it tends to go down well with kids. Spoon it on after cooking if you want a milder version for them."
-  },
-  {
-   "name": "Beef burgers with wedges and coleslaw",
-   "info": "40 min · Serves 4",
-   "ingredients": [
-    "500g beef mince (20% fat)",
-    "1kg potatoes, cut into wedges",
-    "4 seeded burger buns",
-    "50g grated mature cheddar",
-    "300g coleslaw",
-    "1 tbsp oil, salt and pepper"
-   ],
-   "method": [
-    "Heat the oven to 220°C (200°C fan). Toss the wedges in 1 tbsp oil and salt, spread on a tray, and roast for 30 to 35 minutes, turning halfway.",
-    "Divide the mince into four and shape into patties, pressing a dip into the middle of each so they cook flat.",
-    "Season the patties with salt and pepper. Fry in a hot pan for 4 to 5 minutes each side until cooked through.",
-    "Top each burger with a sprinkle of cheese and let it melt for 1 minute with the lid on.",
-    "Toast the buns cut side down for 1 minute.",
-    "Assemble burgers and serve with the wedges and coleslaw."
-   ],
-   "tip": "Kids' tip: Make one small patty for each child, and let them top their own."
-  },
-  {
-   "name": "Tomato, spinach and mozzarella gnocchi bake",
-   "info": "30 min · Serves 4",
-   "ingredients": [
-    "500g gnocchi (your packet)",
-    "1 tbsp oil",
-    "400g tin finely chopped tomatoes",
-    "1 tsp dried mixed herbs",
-    "250g baby spinach",
-    "125g mozzarella, drained and torn",
-    "50g grated mature cheddar",
-    "Salt and pepper"
-   ],
-   "method": [
-    "Heat the oven to 200°C (180°C fan).",
-    "Heat the oil in a large frying pan over a medium-high heat. Fry the gnocchi for 5 to 6 minutes, turning, until golden in places.",
-    "Stir in the tomatoes and herbs. Season with salt and pepper and simmer for 5 minutes.",
-    "Add the spinach a handful at a time, stirring until wilted.",
-    "Tip everything into an ovenproof dish. Scatter over the mozzarella and cheddar.",
-    "Bake for 10 to 12 minutes until the cheese is melted and bubbling. Serve straight away."
-   ],
-   "tip": "Kids' tip: Let the kids tear the mozzarella and sprinkle the cheese themselves. Keep a few gnocchi plain on their plate if they want them without sauce."
+   "tip": "Kids' tip: Flake the salmon off the skin and mix it in with the potatoes for little ones."
   }
  ],
  "items": [
@@ -208,154 +213,178 @@
    "aisle": "Essentials (every week, Sainsbury's)"
   },
   {
-   "name": "Chicken breast fillets 1.6kg",
-   "note": "Fajitas and honey soy",
-   "price": 10.65,
+   "name": "Chicken breast fillets 1kg",
+   "note": "Creamy pasta and katsu",
+   "price": 6.69,
    "aisle": "Meat & fish"
   },
   {
-   "name": "12 pork sausages 681g",
-   "note": "Traybake",
-   "price": 2.65,
+   "name": "Beef mince 12% fat 500g",
+   "note": "Bolognese",
+   "price": 4.75,
    "aisle": "Meat & fish"
   },
   {
-   "name": "Beef mince 20% fat 500g",
-   "note": "Burgers",
-   "price": 3.25,
+   "name": "Skin on salmon fillets x4 480g",
+   "note": "Salmon traybake",
+   "price": 9.75,
    "aisle": "Meat & fish"
   },
   {
-   "name": "Bacon medallions",
-   "note": "Price to confirm",
-   "price": 0,
+   "name": "Wafer thin cooked ham 120g",
+   "note": "Flatbread pizzas",
+   "price": 2.0,
    "aisle": "Meat & fish"
   },
   {
-   "name": "New or baby potatoes 750g",
-   "note": "Traybake",
-   "price": 1.55,
+   "name": "Broccoli",
+   "note": "Creamy pasta",
+   "price": 2.19,
    "aisle": "Fruit & veg"
   },
   {
-   "name": "All rounder potatoes 2kg",
-   "note": "Wedges",
-   "price": 1.32,
-   "aisle": "Fruit & veg"
-  },
-  {
-   "name": "Stir-fry vegetable mix 500g (frozen)",
-   "note": "Honey soy chicken",
-   "price": 2.55,
-   "aisle": "Fruit & veg"
-  },
-  {
-   "name": "Tesco baby spinach 250g",
-   "note": "Gnocchi bake",
-   "price": 1.2,
-   "aisle": "Fruit & veg"
-  },
-  {
-   "name": "Soured cream 300ml",
-   "note": "Fajitas",
-   "price": 0.85,
-   "aisle": "Dairy & chilled"
-  },
-  {
-   "name": "Mature grated cheddar 250g",
-   "note": "Fajitas and burgers",
-   "price": 2.55,
-   "aisle": "Dairy & chilled"
-  },
-  {
-   "name": "Coleslaw 300g",
-   "note": "Burgers",
-   "price": 1.25,
-   "aisle": "Dairy & chilled"
-  },
-  {
-   "name": "Creamfields mozzarella 210g pack (125g drained)",
-   "note": "Gnocchi bake",
-   "price": 0.69,
-   "aisle": "Dairy & chilled"
-  },
-  {
-   "name": "Dairylea Dunkers",
-   "note": "Price to confirm",
-   "price": 0,
-   "aisle": "Dairy & chilled"
-  },
-  {
-   "name": "Yorkshire Provender cauliflower cheese & kale soup 560g × 2",
-   "note": "Sainsbury's, £3.50 each",
-   "price": 7.0,
-   "aisle": "Dairy & chilled"
-  },
-  {
-   "name": "Plain white tortilla wraps 8 pack",
-   "note": "Fajitas",
-   "price": 1.4,
-   "aisle": "Bakery"
-  },
-  {
-   "name": "Seeded large burger buns 4 pack",
-   "note": "Burgers",
-   "price": 1.0,
-   "aisle": "Bakery"
-  },
-  {
-   "name": "Kitchen roll",
-   "note": "Price to confirm",
-   "price": 0,
-   "aisle": "Cupboard"
-  },
-  {
-   "name": "Olive oil bottle",
-   "note": "Price to confirm",
-   "price": 0,
-   "aisle": "Cupboard"
-  },
-  {
-   "name": "White chocolate chips",
-   "note": "Price to confirm",
-   "price": 0,
-   "aisle": "Cupboard"
-  },
-  {
-   "name": "Fajita seasoning 30g",
-   "note": "Fajitas",
+   "name": "Brown onions 3 pack",
+   "note": "Bolognese",
    "price": 0.95,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Garlic 4 pack",
+   "note": "Pasta and bolognese",
+   "price": 0.87,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Carrots 1kg",
+   "note": "Bolognese",
+   "price": 0.69,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Cucumber",
+   "note": "Katsu curry",
+   "price": 0.99,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Baby potatoes 1kg",
+   "note": "Salmon traybake",
+   "price": 1.05,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Fine green beans 200g",
+   "note": "Salmon traybake",
+   "price": 1.4,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Lemon",
+   "note": "Salmon traybake. Price to confirm",
+   "price": 0,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Mixed leaf salad 90g",
+   "note": "Flatbread pizzas",
+   "price": 1.0,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Light soft cheese 250g",
+   "note": "Creamy pasta",
+   "price": 1.95,
+   "aisle": "Dairy & chilled"
+  },
+  {
+   "name": "Grated mature cheddar 250g",
+   "note": "Pasta and bolognese",
+   "price": 2.55,
+   "aisle": "Dairy & chilled"
+  },
+  {
+   "name": "Grated mozzarella 250g",
+   "note": "Flatbread pizzas",
+   "price": 2.55,
+   "aisle": "Dairy & chilled"
+  },
+  {
+   "name": "Plain naan 2 pack x 2",
+   "note": "Flatbread pizzas",
+   "price": 1.38,
+   "aisle": "Bakery"
+  },
+  {
+   "name": "Penne 500g",
+   "note": "Creamy pasta",
+   "price": 0.69,
    "aisle": "Cupboard"
   },
   {
-   "name": "Light soy sauce 150ml",
-   "note": "Honey soy chicken",
-   "price": 0.55,
+   "name": "Spaghetti 500g",
+   "note": "Bolognese",
+   "price": 0.75,
    "aisle": "Cupboard"
   },
   {
-   "name": "Stockwell & Co honey 340g",
-   "note": "Honey soy chicken",
-   "price": 0.74,
-   "aisle": "Cupboard"
-  },
-  {
-   "name": "Tesco Italian finely chopped tomatoes 400g",
-   "note": "Gnocchi bake",
+   "name": "Chopped tomatoes 400g",
+   "note": "Bolognese",
    "price": 0.47,
    "aisle": "Cupboard"
   },
   {
-   "name": "Sainsbury's plain poppadoms 64g",
-   "note": "",
-   "price": 1.5,
-   "aisle": "Extras (Sainsbury's)"
+   "name": "Tomato puree 200g",
+   "note": "Bolognese",
+   "price": 0.59,
+   "aisle": "Cupboard"
   },
   {
-   "name": "Sainsbury's mango chutney 240g",
-   "note": "",
-   "price": 1.0,
-   "aisle": "Extras (Sainsbury's)"
+   "name": "Beef stock cubes",
+   "note": "Bolognese",
+   "price": 1.1,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Dried mixed herbs",
+   "note": "Bolognese, pizzas, salmon",
+   "price": 1.1,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Katsu curry sauce 340g",
+   "note": "Katsu curry",
+   "price": 1.25,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Panko breadcrumbs 100g",
+   "note": "Katsu curry",
+   "price": 1.4,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Plain flour 500g",
+   "note": "Katsu curry",
+   "price": 0.45,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Microwave basmati rice x 2",
+   "note": "Katsu curry",
+   "price": 1.1,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Passata 500g",
+   "note": "Flatbread pizzas",
+   "price": 0.45,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Sweetcorn 198g tin",
+   "note": "Flatbread pizzas",
+   "price": 0.3,
+   "aisle": "Cupboard"
   }
  ]
 }
