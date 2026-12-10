@@ -113,99 +113,99 @@
  "items": [
   {
    "name": "Müller Corner yoghurts 6 x 124g",
-   "note": "",
+   "note": "Essentials",
    "price": 4.0,
-   "aisle": "Essentials (every week, Sainsbury's)"
+   "aisle": "Dairy & chilled"
   },
   {
    "name": "Large free range eggs 12 pack",
-   "note": "",
+   "note": "Essentials",
    "price": 3.3,
-   "aisle": "Essentials (every week, Sainsbury's)"
+   "aisle": "Dairy & chilled"
   },
   {
    "name": "Satay chicken skewers, ready to eat",
-   "note": "",
+   "note": "Essentials",
    "price": 4.0,
-   "aisle": "Essentials (every week, Sainsbury's)"
+   "aisle": "Meat & fish"
   },
   {
    "name": "Cadbury Fingers snack pack",
-   "note": "",
+   "note": "Essentials",
    "price": 1.25,
-   "aisle": "Essentials (every week, Sainsbury's)"
+   "aisle": "Snacks"
   },
   {
    "name": "Oreo lunchbox snack pack",
-   "note": "",
+   "note": "Essentials",
    "price": 1.25,
-   "aisle": "Essentials (every week, Sainsbury's)"
+   "aisle": "Snacks"
   },
   {
    "name": "Soft medium sliced white loaf 800g",
-   "note": "",
+   "note": "Essentials",
    "price": 0.74,
    "aisle": "Bakery"
   },
   {
    "name": "Plain bagels 5 pack",
-   "note": "",
+   "note": "Essentials",
    "price": 0.99,
    "aisle": "Bakery"
   },
   {
    "name": "Waffle Amour toasting waffles 8 pack × 2",
-   "note": "£1.65 each",
+   "note": "Essentials · £1.65 each",
    "price": 3.3,
    "aisle": "Bakery"
   },
   {
    "name": "Hazelnut chocolate spread 400g",
-   "note": "",
+   "note": "Essentials",
    "price": 1.65,
-   "aisle": "Essentials (every week, Sainsbury's)"
+   "aisle": "Cupboard"
   },
   {
    "name": "Sainsbury's variety multipack crisps 22 x 25g × 2",
-   "note": "",
+   "note": "Essentials",
    "price": 5.84,
-   "aisle": "Essentials (every week, Sainsbury's)"
+   "aisle": "Snacks"
   },
   {
    "name": "Instant noodles multipack",
-   "note": "",
+   "note": "Essentials",
    "price": 6.0,
-   "aisle": "Essentials (every week, Sainsbury's)"
+   "aisle": "Cupboard"
   },
   {
    "name": "Sainsbury's semi skimmed milk 4 pint",
-   "note": "",
+   "note": "Essentials",
    "price": 1.75,
-   "aisle": "Essentials (every week, Sainsbury's)"
+   "aisle": "Dairy & chilled"
   },
   {
    "name": "Sainsbury's strawberries 400g",
-   "note": "",
+   "note": "Essentials",
    "price": 2.5,
-   "aisle": "Essentials (every week, Sainsbury's)"
+   "aisle": "Fruit & veg"
   },
   {
    "name": "Sainsbury's satsumas 600g",
-   "note": "",
+   "note": "Essentials",
    "price": 1.5,
-   "aisle": "Essentials (every week, Sainsbury's)"
+   "aisle": "Fruit & veg"
   },
   {
    "name": "Bananas, loose (about 1kg)",
-   "note": "Approx. price",
+   "note": "Essentials · Approx. price",
    "price": 0.95,
-   "aisle": "Essentials (every week, Sainsbury's)"
+   "aisle": "Fruit & veg"
   },
   {
    "name": "Sainsbury's lightly salted wholegrain rice cakes 135g",
-   "note": "",
+   "note": "Essentials",
    "price": 0.95,
-   "aisle": "Essentials (every week, Sainsbury's)"
+   "aisle": "Snacks"
   },
   {
    "name": "Chicken breast fillets 1.6kg",
@@ -247,7 +247,7 @@
    "name": "Stir-fry vegetable mix 500g (frozen)",
    "note": "Honey soy chicken",
    "price": 2.55,
-   "aisle": "Fruit & veg"
+   "aisle": "Frozen"
   },
   {
    "name": "Tesco baby spinach 250g",
@@ -307,7 +307,7 @@
    "name": "Kitchen roll",
    "note": "Price to confirm",
    "price": 0,
-   "aisle": "Cupboard"
+   "aisle": "Household"
   },
   {
    "name": "Olive oil bottle",
@@ -349,13 +349,13 @@
    "name": "Sainsbury's plain poppadoms 64g",
    "note": "",
    "price": 1.5,
-   "aisle": "Extras (Sainsbury's)"
+   "aisle": "Cupboard"
   },
   {
    "name": "Sainsbury's mango chutney 240g",
    "note": "",
    "price": 1.0,
-   "aisle": "Extras (Sainsbury's)"
+   "aisle": "Cupboard"
   },
   {
    "name": "Sweet peppers 3 pack",
@@ -397,7 +397,7 @@
    "name": "Fresh gnocchi 500g",
    "note": "Gnocchi bake",
    "price": 2.25,
-   "aisle": "Fruit & veg"
+   "aisle": "Dairy & chilled"
   },
   {
    "name": "Dried mixed herbs",

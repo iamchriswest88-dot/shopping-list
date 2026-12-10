@@ -136,7 +136,8 @@ ul.items{list-style:none;margin:4px 0 0;padding:0}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
 <script>
 (function(){
-const AISLES=["Essentials (every week, Sainsbury's)","Meat & fish","Fruit & veg","Dairy & chilled","Bakery","Cupboard","Extras (Sainsbury's)","Other"];
+const SHOP_AISLES=["Fruit & veg","Bakery","Meat & fish","Dairy & chilled","Cupboard","Snacks","Frozen","Household"];
+const AISLES=[...SHOP_AISLES,"Essentials (every week, Sainsbury's)","Extras (Sainsbury's)","Other"];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const gbp=n=>"£"+(Number(n)||0).toFixed(2);
@@ -147,7 +148,7 @@ let mode="home",needsSetup=false;
 try{if(localStorage.getItem("shop-mode")==="shop")mode="shop"}catch(e){}
 let items=[],week=null,lastWeek=null,sb=null,loaded=false,weekNums=[],shownIdx=-1,shown=null;const weekCache={};
 
-$("iAisle").innerHTML=AISLES.map(a=>`<option>${esc(a)}</option>`).join("");
+$("iAisle").innerHTML=[...SHOP_AISLES,"Other"].map(a=>`<option>${esc(a)}</option>`).join("");
 
 
 function rowHtml(i,checked){
