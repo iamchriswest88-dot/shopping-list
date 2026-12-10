@@ -72,6 +72,16 @@ ul.items{list-style:none;margin:4px 0 0;padding:0}
 .card li{margin:4px 0}
 .tip{margin-top:14px;background:var(--band);border-radius:10px;padding:10px 14px;font-size:15px}
 .foot{margin-top:28px;color:var(--muted);font-size:13px}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.modes button{font:700 15px Figtree,system-ui,sans-serif;min-height:46px;border-radius:23px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;padding:0 8px}
+.modes button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.modehint{margin:0 0 8px;color:var(--muted);font-size:14px}
+.homeall{margin-top:22px;border:1px solid var(--line);border-radius:12px}
+.homeall summary{padding:12px 14px;font-weight:800;cursor:pointer}
+.homeall li{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px;padding:4px 6px 4px 14px;border-top:1px solid var(--line)}
+.homeall li .btn{min-height:40px;font-size:14px;padding:0 12px}
+.setup{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--band);font-size:14px}
+.setup code{display:block;margin-top:6px;padding:8px;background:var(--bg);border-radius:8px;font-size:13px;overflow-wrap:anywhere;user-select:all}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){.fill,.box svg{transition:none}}
 </style>
@@ -80,7 +90,7 @@ ul.items{list-style:none;margin:4px 0 0;padding:0}
 <div class="wrap" id="app">
 <header>
 <h1>Shopping list</h1>
-<p class="sub">Shared with the family. Anyone with this link can add, tick and remove items.</p>
+<p class="sub">Shared with the family. Check what you have at home first, then tick things off in the shop.</p>
 </header>
 
 <section class="meals" id="mealsView" aria-labelledby="mealsTitle">
@@ -91,11 +101,16 @@ ul.items{list-style:none;margin:4px 0 0;padding:0}
 </section>
 <div id="listView">
 <div class="bar">
-<div class="stats"><span class="count" id="count">Loading…</span><span class="left">Still to get: <b id="left">£0.00</b> of <b id="total">£0.00</b></span></div>
+<div class="modes" role="tablist" aria-label="Shopping step">
+<button type="button" role="tab" id="modeHome" aria-selected="true">1. Check at home</button>
+<button type="button" role="tab" id="modeShop" aria-selected="false">2. In the shop</button>
+</div>
+<p class="modehint" id="modeHint"></p>
+<div class="stats"><span class="count" id="count">Loading…</span><span class="left"><span id="leftLabel">Still to get</span>: <b id="left">£0.00</b> of <b id="total">£0.00</b></span></div>
 <div class="track" aria-hidden="true"><div class="fill" id="fill"></div></div>
 <div class="tools">
 <button type="button" class="btn" id="hideBtn" aria-pressed="false">Hide ticked</button>
-<button type="button" class="btn" id="clearBtn">Remove ticked</button>
+<button type="button" class="btn" id="clearBtn">Clear after shop</button>
 </div>
 </div>
 <div class="banner" id="weekBanner" hidden>
@@ -109,6 +124,7 @@ ul.items{list-style:none;margin:4px 0 0;padding:0}
 <button type="submit" class="btn solid">Add to list</button>
 </form>
 <div class="status" id="status" role="status" aria-live="polite"></div>
+<div class="setup" id="setup" hidden>One-time update needed for the "at home" check. In Supabase, open SQL Editor, paste this line and press Run:<code>alter table public.shopping_items add column if not exists have boolean not null default false;</code></div>
 <div id="list"></div>
 </div>
 
@@ -127,29 +143,48 @@ const gbp=n=>"£"+(Number(n)||0).toFixed(2);
 const TICK='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 const app=$("app"),list=$("list");
 const say=t=>{$("status").textContent=t};
+let mode="home",needsSetup=false;
+try{if(localStorage.getItem("shop-mode")==="shop")mode="shop"}catch(e){}
 let items=[],week=null,lastWeek=null,sb=null,loaded=false,weekNums=[],shownIdx=-1,shown=null;const weekCache={};
 
 $("iAisle").innerHTML=AISLES.map(a=>`<option>${esc(a)}</option>`).join("");
 
 
+function rowHtml(i,checked){
+  return `<li class="row" role="checkbox" tabindex="0" aria-checked="${!!checked}" data-id="${esc(i.id)}"><span class="box">${TICK}</span><span class="name">${esc(i.name)}${i.note?`<span class="note">${esc(i.note)}</span>`:""}</span><span class="price">${Number(i.price)?gbp(i.price):"–"}</span><button type="button" class="del" data-id="${esc(i.id)}" aria-label="Remove ${esc(i.name)}">×</button></li>`;
+}
 function render(){
-  let n=0,total=0,left=0;
-  items.forEach(i=>{const p=Number(i.price)||0;total+=p;if(i.ticked)n++;else left+=p});
-  $("count").textContent=loaded?(n+" of "+items.length+" ticked"):"Loading…";
-  $("left").textContent=gbp(left);$("total").textContent=gbp(total);
-  $("fill").style.width=(items.length?n/items.length*100:0)+"%";
-  const known=new Set(AISLES);
-  const groups=AISLES.map(a=>[a,items.filter(i=>(known.has(i.aisle)?i.aisle:"Other")===a)]).filter(g=>g[1].length);
+  const home=mode==="home";
+  $("modeHome").setAttribute("aria-selected",home);$("modeShop").setAttribute("aria-selected",!home);
+  $("modeHint").textContent=home?"Tick anything you already have. It won't be on the list in the shop.":"Tick items as they go in the trolley.";
+  $("setup").hidden=!needsSetup;
+  const sum=L=>L.reduce((t,i)=>t+(Number(i.price)||0),0);
+  const have=items.filter(i=>i.have), need=items.filter(i=>!i.have);
+  let shown,checked,n,of;
+  if(home){shown=items;checked=i=>!!i.have;n=have.length;of=items.length;
+    $("count").textContent=loaded?`${n} of ${of} already at home`:"Loading…";
+    $("leftLabel").textContent="To buy";$("left").textContent=gbp(sum(need));$("total").textContent=gbp(sum(items));
+  }else{shown=need;checked=i=>!!i.ticked;n=need.filter(i=>i.ticked).length;of=need.length;
+    $("count").textContent=loaded?`${n} of ${of} in the trolley`:"Loading…";
+    $("leftLabel").textContent="Still to get";$("left").textContent=gbp(sum(need.filter(i=>!i.ticked)));$("total").textContent=gbp(sum(need));
+  }
+  $("fill").style.width=(of?n/of*100:0)+"%";
   if(loaded&&!items.length){list.innerHTML='<div class="empty">The list is empty. Add something above.</div>';renderBanner();return}
-  list.innerHTML=groups.map(([a,rows])=>{
+  const known=new Set(AISLES);
+  const groups=AISLES.map(a=>[a,shown.filter(i=>(known.has(i.aisle)?i.aisle:"Other")===a)]).filter(g=>g[1].length);
+  let out=groups.map(([a,rows])=>{
     rows.sort((x,y)=>(Number(x.sort)||0)-(Number(y.sort)||0));
-    const sub=rows.reduce((t,i)=>t+(Number(i.price)||0),0);
-    return `<section class="${rows.every(r=>r.ticked)?"alldone":""}"><h2>${esc(a)}<span>${gbp(sub)}</span></h2><ul class="items">`+
-      rows.map(i=>`<li class="row" role="checkbox" tabindex="0" aria-checked="${!!i.ticked}" data-id="${esc(i.id)}"><span class="box">${TICK}</span><span class="name">${esc(i.name)}${i.note?`<span class="note">${esc(i.note)}</span>`:""}</span><span class="price">${Number(i.price)?gbp(i.price):"–"}</span><button type="button" class="del" data-id="${esc(i.id)}" aria-label="Remove ${esc(i.name)}">×</button></li>`).join("")+
-      `</ul></section>`;
+    return `<section class="${rows.every(checked)?"alldone":""}"><h2>${esc(a)}<span>${gbp(sum(rows))}</span></h2><ul class="items">`+rows.map(i=>rowHtml(i,checked(i))).join("")+`</ul></section>`;
   }).join("");
+  if(!home&&loaded&&!need.length)out='<div class="empty">You have everything at home. Nothing to buy.</div>';
+  if(!home&&have.length)out+=`<details class="homeall"><summary>Already at home (${have.length})</summary><ul class="items">`+
+    have.map(i=>`<li><span>${esc(i.name)}</span><button type="button" class="btn needit" data-id="${esc(i.id)}">Need it</button></li>`).join("")+`</ul></details>`;
+  list.innerHTML=out;
   renderBanner();
 }
+function setMode(m){mode=m;try{localStorage.setItem("shop-mode",m)}catch(e){}render();window.scrollTo({top:$("listView").offsetTop,behavior:"smooth"})}
+$("modeHome").onclick=()=>setMode("home");
+$("modeShop").onclick=()=>setMode("shop");
 
 function renderBanner(){
   const show=!!(loaded&&week&&week.week&&Array.isArray(week.items)&&week.items.length&&lastWeek!==week.week);
@@ -192,6 +227,7 @@ async function load(){
   ]);
   if(r1.error){say("Can't load the list right now. Try refreshing.");return}
   items=r1.data||[];
+  needsSetup=items.length>0&&!("have" in items[0]);
   if(!r2.error)lastWeek=r2.data?r2.data.value:null;
   loaded=true;say("");render();
 }
@@ -208,11 +244,23 @@ list.addEventListener("click",async e=>{
     if(error)fail();
     return;
   }
+  const nb=e.target.closest(".needit");
+  if(nb){const it=items.find(i=>i.id===nb.dataset.id);if(!it)return;
+    it.have=false;render();
+    const {error}=await sb.from("shopping_items").update({have:false}).eq("id",it.id);
+    if(error)fail();return}
   const r=e.target.closest(".row");if(!r)return;
   const it=items.find(i=>i.id===r.dataset.id);if(!it)return;
-  it.ticked=!it.ticked;render();
-  const {error}=await sb.from("shopping_items").update({ticked:it.ticked}).eq("id",it.id);
-  if(error)fail();
+  if(mode==="home"){
+    if(needsSetup){say("Run the one-time update shown above first.");return}
+    it.have=!it.have;if(it.have)it.ticked=false;render();
+    const {error}=await sb.from("shopping_items").update(it.have?{have:true,ticked:false}:{have:false}).eq("id",it.id);
+    if(error)fail();
+  }else{
+    it.ticked=!it.ticked;render();
+    const {error}=await sb.from("shopping_items").update({ticked:it.ticked}).eq("id",it.id);
+    if(error)fail();
+  }
 });
 list.addEventListener("keydown",e=>{
   if((e.key===" "||e.key==="Enter")&&e.target.classList.contains("row")){e.preventDefault();e.target.click()}
@@ -238,16 +286,16 @@ $("hideBtn").onclick=()=>{
 let armed=null;
 $("clearBtn").onclick=async()=>{
   if(!sb)return;
-  const ticked=items.filter(i=>i.ticked);
-  if(!ticked.length){say("Nothing ticked yet.");return}
+  const done=items.filter(i=>i.ticked||i.have);
+  if(!done.length){say("Nothing to clear yet. Bought and already-at-home items are cleared here.");return}
   const b=$("clearBtn");
-  if(!armed){b.textContent=`Tap again to remove ${ticked.length}`;b.classList.add("warn");
-    armed=setTimeout(()=>{armed=null;b.textContent="Remove ticked";b.classList.remove("warn")},3000);return}
-  clearTimeout(armed);armed=null;b.textContent="Remove ticked";b.classList.remove("warn");
-  const ids=ticked.map(i=>i.id);
-  items=items.filter(i=>!i.ticked);render();
+  if(!armed){b.textContent=`Tap again to clear ${done.length}`;b.classList.add("warn");
+    armed=setTimeout(()=>{armed=null;b.textContent="Clear after shop";b.classList.remove("warn")},3000);return}
+  clearTimeout(armed);armed=null;b.textContent="Clear after shop";b.classList.remove("warn");
+  const ids=done.map(i=>i.id);
+  items=items.filter(i=>!(i.ticked||i.have));render();
   const {error}=await sb.from("shopping_items").delete().in("id",ids);
-  if(error)fail();else say(`Removed ${ids.length} ticked items.`);
+  if(error)fail();else say(`Cleared ${ids.length} items. Anything not bought is still on the list.`);
 };
 
 async function addWeek(w,isCurrent,b){

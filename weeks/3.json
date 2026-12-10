@@ -385,6 +385,24 @@
    "note": "Flatbread pizzas",
    "price": 0.3,
    "aisle": "Cupboard"
+  },
+  {
+   "name": "Sunflower oil 1L",
+   "note": "Cooking oil for every meal",
+   "price": 1.49,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Table salt 750g",
+   "note": "",
+   "price": 0.75,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Ground black pepper 48g",
+   "note": "",
+   "price": 1.45,
+   "aisle": "Cupboard"
   }
  ],
  "n": 3

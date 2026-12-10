@@ -10,6 +10,7 @@ create table if not exists public.shopping_items (
   price numeric(7,2) not null default 0 check (price >= 0 and price < 1000),
   aisle text not null default 'Cupboard' check (char_length(aisle) <= 60),
   ticked boolean not null default false,
+  have boolean not null default false,
   sort bigint not null default 0,
   week text not null default '' check (char_length(week) <= 60),
   created_at timestamptz not null default now()
@@ -41,3 +42,6 @@ begin
   alter publication supabase_realtime add table public.shopping_items;
 exception when duplicate_object then null;
 end $$;
+
+-- Added later: 'already have it at home' tick for the pre-shop check (safe to run again).
+alter table public.shopping_items add column if not exists have boolean not null default false;

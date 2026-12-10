@@ -356,6 +356,42 @@
    "note": "",
    "price": 1.0,
    "aisle": "Extras (Sainsbury's)"
+  },
+  {
+   "name": "Sweet peppers 3 pack",
+   "note": "Fajitas and traybake",
+   "price": 2.1,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Brown onions 3 pack",
+   "note": "Fajitas and traybake",
+   "price": 0.95,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Microwave basmati rice x 2",
+   "note": "Honey soy chicken",
+   "price": 1.1,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Sunflower oil 1L",
+   "note": "Cooking oil for every meal",
+   "price": 1.49,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Table salt 750g",
+   "note": "",
+   "price": 0.75,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Ground black pepper 48g",
+   "note": "",
+   "price": 1.45,
+   "aisle": "Cupboard"
   }
  ],
  "n": 2
