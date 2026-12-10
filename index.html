@@ -19,6 +19,11 @@ h1{margin:0;font-weight:800;font-size:clamp(32px,7vw,44px);line-height:1.05;lett
 .meals{margin-top:18px}
 .meals h2{margin-bottom:4px}
 .meals .card{margin-top:10px}
+.weeknav{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;align-items:center;gap:8px;margin-top:10px}
+.weeknav .btn{padding:0;font-size:22px;line-height:1}
+#weekLabel{text-align:center;font-weight:800;font-size:18px}
+#weekLabel small{display:block;font-weight:600;font-size:13px;color:var(--muted)}
+#addShown{margin-top:12px}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line)}
 .stats{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
 .count{font-weight:800;font-size:20px}
@@ -79,8 +84,10 @@ ul.items{list-style:none;margin:4px 0 0;padding:0}
 </header>
 
 <section class="meals" id="mealsView" aria-labelledby="mealsTitle">
-<h2 id="mealsTitle">This week's meals<span>Tap a meal for the recipe</span></h2>
+<h2 id="mealsTitle">Meals<span>Tap a meal for the recipe</span></h2>
+<div class="weeknav"><button type="button" class="btn" id="prevWeek" aria-label="Previous week">‹</button><div id="weekLabel" aria-live="polite">Loading…</div><button type="button" class="btn" id="nextWeek" aria-label="Next week">›</button></div>
 <div id="meals"></div>
+<button type="button" class="btn" id="addShown" hidden>Add this week's items to the list</button>
 </section>
 <div id="listView">
 <div class="bar">
@@ -120,7 +127,7 @@ const gbp=n=>"£"+(Number(n)||0).toFixed(2);
 const TICK='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 const app=$("app"),list=$("list");
 const say=t=>{$("status").textContent=t};
-let items=[],week=null,lastWeek=null,sb=null,loaded=false;
+let items=[],week=null,lastWeek=null,sb=null,loaded=false,weekNums=[],shownIdx=-1,shown=null;const weekCache={};
 
 $("iAisle").innerHTML=AISLES.map(a=>`<option>${esc(a)}</option>`).join("");
 
@@ -147,17 +154,35 @@ function render(){
 function renderBanner(){
   const show=!!(loaded&&week&&week.week&&Array.isArray(week.items)&&week.items.length&&lastWeek!==week.week);
   $("weekBanner").hidden=!show;
-  if(show)$("weekText").textContent=`New: ${week.title||"this week's meals"} (${week.items.length} items).`;
+  if(show)$("weekText").textContent=`New: Week ${week.n} meals are ready (${week.items.length} items).`;
 }
 
 function renderMeals(){
-  if(!week||!Array.isArray(week.meals)){$("meals").innerHTML='<p class="sub">No meals planned yet.</p>';return}
-  $("mealsTitle").firstChild.textContent=(week.title||"This week's meals");
-  $("meals").innerHTML=week.meals.map(m=>`<details class="card"><summary><b>${esc(m.name)}</b><span>${esc(m.info)}</span></summary><div class="body">
+  const n=shown&&shown.n, cur=week&&week.n;
+  $("weekLabel").innerHTML=shown?`Week ${esc(n)}<small>${n===cur?"This week":(n<cur?"Past week":"Coming up")}</small>`:"No meals planned yet";
+  $("prevWeek").disabled=shownIdx<=0;$("nextWeek").disabled=shownIdx<0||shownIdx>=weekNums.length-1;
+  $("addShown").hidden=!(shown&&Array.isArray(shown.items)&&shown.items.length);
+  if(shown)$("addShown").textContent=`Add Week ${n}'s items to the list (${shown.items.length})`;
+  if(!shown||!Array.isArray(shown.meals)){$("meals").innerHTML="";return}
+  $("meals").innerHTML=shown.meals.map(m=>`<details class="card"><summary><b>${esc(m.name)}</b><span>${esc(m.info)}</span></summary><div class="body">
 <h3>You'll need</h3><ul>${(m.ingredients||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
 <h3>Method</h3><ol>${(m.method||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ol>
 ${m.tip?`<div class="tip">${esc(m.tip)}</div>`:""}</div></details>`).join("");
 }
+async function getWeek(n){
+  if(weekCache[n])return weekCache[n];
+  const r=await fetch(`weeks/${encodeURIComponent(n)}.json`,{cache:"no-store"});
+  if(!r.ok)throw new Error("missing");
+  const w=await r.json();w.n=Number(w.n)||n;weekCache[n]=w;return w;
+}
+async function showWeek(i){
+  if(i<0||i>=weekNums.length)return;
+  shownIdx=i;
+  try{shown=await getWeek(weekNums[i])}catch(e){shown=null;say("Couldn't load that week's meals.")}
+  renderMeals();
+}
+$("prevWeek").onclick=()=>showWeek(shownIdx-1);
+$("nextWeek").onclick=()=>showWeek(shownIdx+1);
 
 // Data
 async function load(){
@@ -225,24 +250,40 @@ $("clearBtn").onclick=async()=>{
   if(error)fail();else say(`Removed ${ids.length} ticked items.`);
 };
 
-$("weekBtn").onclick=async()=>{
-  if(!sb||!week)return;
-  const b=$("weekBtn");b.disabled=true;b.textContent="Adding…";
+async function addWeek(w,isCurrent,b){
+  if(!sb||!w)return;
+  const label=b.textContent;b.disabled=true;b.textContent="Adding…";
   const base=Date.now();
-  const rows=week.items.map((i,k)=>({name:String(i.name).slice(0,120),note:String(i.note||"").slice(0,120),price:Math.min(999,Math.max(0,Number(i.price)||0)),aisle:String(i.aisle||"Other").slice(0,60),ticked:false,sort:base+k,week:String(week.week).slice(0,60)}));
-  // Mark the week first so two people tapping at once don't both add it.
-  const m=await sb.from("shopping_meta").upsert({key:"last_week",value:String(week.week).slice(0,200)});
-  if(m.error){b.disabled=false;b.textContent="Add this week's items";fail();return}
-  lastWeek=week.week;
+  const rows=w.items.map((i,k)=>({name:String(i.name).slice(0,120),note:String(i.note||"").slice(0,120),price:Math.min(999,Math.max(0,Number(i.price)||0)),aisle:String(i.aisle||"Other").slice(0,60),ticked:false,sort:base+k,week:String(w.week||"").slice(0,60)}));
+  if(isCurrent){
+    // Mark the week first so two people tapping at once don't both add it.
+    const m=await sb.from("shopping_meta").upsert({key:"last_week",value:String(w.week).slice(0,200)});
+    if(m.error){b.disabled=false;b.textContent=label;fail();return}
+    lastWeek=w.week;
+  }
   const {error}=await sb.from("shopping_items").insert(rows);
-  b.disabled=false;b.textContent="Add this week's items";
-  if(error){say("Couldn't add the week's items. Try again.");await sb.from("shopping_meta").upsert({key:"last_week",value:""});lastWeek="";}
-  else say(`Added ${rows.length} items for ${week.title||"this week"}.`);
+  b.disabled=false;b.textContent=label;
+  if(error){say("Couldn't add the week's items. Try again.");if(isCurrent){await sb.from("shopping_meta").upsert({key:"last_week",value:""});lastWeek="";}}
+  else say(`Added ${rows.length} items from Week ${w.n}.`);
   load();
+}
+$("weekBtn").onclick=()=>addWeek(week,true,$("weekBtn"));
+$("addShown").onclick=()=>{
+  if(!shown)return;
+  const isCurrent=week&&shown.n===week.n;
+  if(!confirm(`Add Week ${shown.n}'s ${shown.items.length} items to the shopping list?`))return;
+  addWeek(shown,isCurrent,$("addShown"));
 };
 
 // Start
-fetch("week.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(w=>{week=w;renderMeals();renderBanner()}).catch(()=>renderMeals());
+fetch("weeks/index.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(async ix=>{
+  if(!ix||!Array.isArray(ix.weeks)||!ix.weeks.length){renderMeals();return}
+  weekNums=ix.weeks.map(Number).filter(n=>n>0).sort((a,b)=>a-b);
+  const cur=Number(ix.current)||weekNums[weekNums.length-1];
+  try{week=await getWeek(cur)}catch(e){week=null}
+  await showWeek(Math.max(0,weekNums.indexOf(cur)));
+  renderBanner();
+}).catch(()=>renderMeals());
 
 const cfg=window.SHOP_CONFIG;
 if(!window.supabase||!cfg){say("Can't connect right now. Try refreshing.");return}

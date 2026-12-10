@@ -1,0 +1,362 @@
+{
+ "week": "2026-12-week2",
+ "title": "Week 2 dinners",
+ "meals": [
+  {
+   "name": "Chicken fajitas",
+   "info": "30 min · Serves 4",
+   "ingredients": [
+    "600g chicken breast fillets, sliced into strips",
+    "2 peppers, sliced",
+    "1 white onion, sliced",
+    "1 sachet fajita seasoning (30g)",
+    "8 plain tortilla wraps",
+    "300ml soured cream, about half the pot",
+    "100g grated mature cheddar",
+    "1 tbsp oil"
+   ],
+   "method": [
+    "Toss the chicken strips with the fajita seasoning and half the oil.",
+    "Heat the rest of the oil in a large frying pan over a high heat. Fry the chicken for 6 to 8 minutes until cooked through and golden. Set aside.",
+    "In the same pan, fry the peppers and onion for 5 to 6 minutes until soft.",
+    "Return the chicken to the pan with a splash of water and stir for 2 minutes.",
+    "Warm the wraps in foil in a 180°C oven for 8 minutes, or microwave them as the pack says.",
+    "Serve with the soured cream and cheese for everyone to build their own."
+   ],
+   "tip": "Kids' tip: Let the kids pick their own fillings. Keep the chilli-spiced chicken on one side for anyone who wants it milder."
+  },
+  {
+   "name": "Sausage and potato traybake",
+   "info": "40 min · Serves 4",
+   "ingredients": [
+    "12 pork sausages (681g pack)",
+    "750g Cornish new potatoes, halved",
+    "1 pepper, chunked",
+    "1 white onion, cut into wedges",
+    "2 tbsp oil, salt and pepper"
+   ],
+   "method": [
+    "Heat the oven to 200°C (180°C fan).",
+    "Toss the potatoes with 1 tbsp oil, salt and pepper. Spread on a large tray and roast for 15 minutes.",
+    "Add the sausages, pepper and onion to the tray with the rest of the oil. Turn everything to coat.",
+    "Roast for 25 to 30 minutes, turning once halfway, until the sausages are cooked through and the potatoes are golden.",
+    "Check the sausages reach 75°C in the middle before serving."
+   ],
+   "tip": "Kids' tip: Put the potatoes and sausages on a plate for each child so they can pick out what they like first."
+  },
+  {
+   "name": "Honey soy chicken with rice and stir-fry veg",
+   "info": "30 min · Serves 4",
+   "ingredients": [
+    "600g chicken breast fillets, sliced into strips",
+    "3 tbsp honey",
+    "3 tbsp light soy sauce",
+    "250g frozen stir-fry vegetable mix (half a 500g bag)",
+    "2 packets microwave basmati rice",
+    "1 tbsp oil"
+   ],
+   "method": [
+    "Mix the honey and soy sauce in a small bowl. Put half aside for the sauce, and toss the chicken strips in the rest. Leave for 10 minutes.",
+    "Heat the oil in a frying pan over a medium-high heat. Fry the chicken for 6 to 8 minutes until golden and cooked through.",
+    "Pour in the reserved honey and soy mixture and bubble for 2 minutes, stirring, until sticky.",
+    "Meanwhile, stir-fry the frozen vegetables in a separate pan for 5 minutes until hot and tender.",
+    "Microwave the rice as the packets say.",
+    "Serve the chicken over the rice with the vegetables on the side."
+   ],
+   "tip": "Kids' tip: The glaze is sweet, so it tends to go down well with kids. Spoon it on after cooking if you want a milder version for them."
+  },
+  {
+   "name": "Beef burgers with wedges and coleslaw",
+   "info": "40 min · Serves 4",
+   "ingredients": [
+    "500g beef mince (20% fat)",
+    "1kg potatoes, cut into wedges",
+    "4 seeded burger buns",
+    "50g grated mature cheddar",
+    "300g coleslaw",
+    "1 tbsp oil, salt and pepper"
+   ],
+   "method": [
+    "Heat the oven to 220°C (200°C fan). Toss the wedges in 1 tbsp oil and salt, spread on a tray, and roast for 30 to 35 minutes, turning halfway.",
+    "Divide the mince into four and shape into patties, pressing a dip into the middle of each so they cook flat.",
+    "Season the patties with salt and pepper. Fry in a hot pan for 4 to 5 minutes each side until cooked through.",
+    "Top each burger with a sprinkle of cheese and let it melt for 1 minute with the lid on.",
+    "Toast the buns cut side down for 1 minute.",
+    "Assemble burgers and serve with the wedges and coleslaw."
+   ],
+   "tip": "Kids' tip: Make one small patty for each child, and let them top their own."
+  },
+  {
+   "name": "Tomato, spinach and mozzarella gnocchi bake",
+   "info": "30 min · Serves 4",
+   "ingredients": [
+    "500g gnocchi (your packet)",
+    "1 tbsp oil",
+    "400g tin finely chopped tomatoes",
+    "1 tsp dried mixed herbs",
+    "250g baby spinach",
+    "125g mozzarella, drained and torn",
+    "50g grated mature cheddar",
+    "Salt and pepper"
+   ],
+   "method": [
+    "Heat the oven to 200°C (180°C fan).",
+    "Heat the oil in a large frying pan over a medium-high heat. Fry the gnocchi for 5 to 6 minutes, turning, until golden in places.",
+    "Stir in the tomatoes and herbs. Season with salt and pepper and simmer for 5 minutes.",
+    "Add the spinach a handful at a time, stirring until wilted.",
+    "Tip everything into an ovenproof dish. Scatter over the mozzarella and cheddar.",
+    "Bake for 10 to 12 minutes until the cheese is melted and bubbling. Serve straight away."
+   ],
+   "tip": "Kids' tip: Let the kids tear the mozzarella and sprinkle the cheese themselves. Keep a few gnocchi plain on their plate if they want them without sauce."
+  }
+ ],
+ "items": [
+  {
+   "name": "Müller Corner yoghurts 6 x 124g",
+   "note": "",
+   "price": 4.0,
+   "aisle": "Essentials (every week, Sainsbury's)"
+  },
+  {
+   "name": "Large free range eggs 12 pack",
+   "note": "",
+   "price": 3.3,
+   "aisle": "Essentials (every week, Sainsbury's)"
+  },
+  {
+   "name": "Satay chicken skewers, ready to eat",
+   "note": "",
+   "price": 4.0,
+   "aisle": "Essentials (every week, Sainsbury's)"
+  },
+  {
+   "name": "Cadbury Fingers snack pack",
+   "note": "",
+   "price": 1.25,
+   "aisle": "Essentials (every week, Sainsbury's)"
+  },
+  {
+   "name": "Oreo lunchbox snack pack",
+   "note": "",
+   "price": 1.25,
+   "aisle": "Essentials (every week, Sainsbury's)"
+  },
+  {
+   "name": "Soft medium sliced white loaf 800g",
+   "note": "",
+   "price": 0.74,
+   "aisle": "Essentials (every week, Sainsbury's)"
+  },
+  {
+   "name": "Plain bagels 5 pack",
+   "note": "",
+   "price": 0.99,
+   "aisle": "Essentials (every week, Sainsbury's)"
+  },
+  {
+   "name": "Waffle Amour toasting waffles 8 pack × 2",
+   "note": "£1.65 each",
+   "price": 3.3,
+   "aisle": "Essentials (every week, Sainsbury's)"
+  },
+  {
+   "name": "Hazelnut chocolate spread 400g",
+   "note": "",
+   "price": 1.65,
+   "aisle": "Essentials (every week, Sainsbury's)"
+  },
+  {
+   "name": "Sainsbury's variety multipack crisps 22 x 25g × 2",
+   "note": "",
+   "price": 5.84,
+   "aisle": "Essentials (every week, Sainsbury's)"
+  },
+  {
+   "name": "Instant noodles multipack",
+   "note": "",
+   "price": 6.0,
+   "aisle": "Essentials (every week, Sainsbury's)"
+  },
+  {
+   "name": "Sainsbury's semi skimmed milk 4 pint",
+   "note": "",
+   "price": 1.75,
+   "aisle": "Essentials (every week, Sainsbury's)"
+  },
+  {
+   "name": "Sainsbury's strawberries 400g",
+   "note": "",
+   "price": 2.5,
+   "aisle": "Essentials (every week, Sainsbury's)"
+  },
+  {
+   "name": "Sainsbury's satsumas 600g",
+   "note": "",
+   "price": 1.5,
+   "aisle": "Essentials (every week, Sainsbury's)"
+  },
+  {
+   "name": "Bananas, loose (about 1kg)",
+   "note": "Approx. price",
+   "price": 0.95,
+   "aisle": "Essentials (every week, Sainsbury's)"
+  },
+  {
+   "name": "Sainsbury's lightly salted wholegrain rice cakes 135g",
+   "note": "",
+   "price": 0.95,
+   "aisle": "Essentials (every week, Sainsbury's)"
+  },
+  {
+   "name": "Chicken breast fillets 1.6kg",
+   "note": "Fajitas and honey soy",
+   "price": 10.65,
+   "aisle": "Meat & fish"
+  },
+  {
+   "name": "12 pork sausages 681g",
+   "note": "Traybake",
+   "price": 2.65,
+   "aisle": "Meat & fish"
+  },
+  {
+   "name": "Beef mince 20% fat 500g",
+   "note": "Burgers",
+   "price": 3.25,
+   "aisle": "Meat & fish"
+  },
+  {
+   "name": "Bacon medallions",
+   "note": "Price to confirm",
+   "price": 0,
+   "aisle": "Meat & fish"
+  },
+  {
+   "name": "New or baby potatoes 750g",
+   "note": "Traybake",
+   "price": 1.55,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "All rounder potatoes 2kg",
+   "note": "Wedges",
+   "price": 1.32,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Stir-fry vegetable mix 500g (frozen)",
+   "note": "Honey soy chicken",
+   "price": 2.55,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Tesco baby spinach 250g",
+   "note": "Gnocchi bake",
+   "price": 1.2,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Soured cream 300ml",
+   "note": "Fajitas",
+   "price": 0.85,
+   "aisle": "Dairy & chilled"
+  },
+  {
+   "name": "Mature grated cheddar 250g",
+   "note": "Fajitas and burgers",
+   "price": 2.55,
+   "aisle": "Dairy & chilled"
+  },
+  {
+   "name": "Coleslaw 300g",
+   "note": "Burgers",
+   "price": 1.25,
+   "aisle": "Dairy & chilled"
+  },
+  {
+   "name": "Creamfields mozzarella 210g pack (125g drained)",
+   "note": "Gnocchi bake",
+   "price": 0.69,
+   "aisle": "Dairy & chilled"
+  },
+  {
+   "name": "Dairylea Dunkers",
+   "note": "Price to confirm",
+   "price": 0,
+   "aisle": "Dairy & chilled"
+  },
+  {
+   "name": "Yorkshire Provender cauliflower cheese & kale soup 560g × 2",
+   "note": "Sainsbury's, £3.50 each",
+   "price": 7.0,
+   "aisle": "Dairy & chilled"
+  },
+  {
+   "name": "Plain white tortilla wraps 8 pack",
+   "note": "Fajitas",
+   "price": 1.4,
+   "aisle": "Bakery"
+  },
+  {
+   "name": "Seeded large burger buns 4 pack",
+   "note": "Burgers",
+   "price": 1.0,
+   "aisle": "Bakery"
+  },
+  {
+   "name": "Kitchen roll",
+   "note": "Price to confirm",
+   "price": 0,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Olive oil bottle",
+   "note": "Price to confirm",
+   "price": 0,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "White chocolate chips",
+   "note": "Price to confirm",
+   "price": 0,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Fajita seasoning 30g",
+   "note": "Fajitas",
+   "price": 0.95,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Light soy sauce 150ml",
+   "note": "Honey soy chicken",
+   "price": 0.55,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Stockwell & Co honey 340g",
+   "note": "Honey soy chicken",
+   "price": 0.74,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Tesco Italian finely chopped tomatoes 400g",
+   "note": "Gnocchi bake",
+   "price": 0.47,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Sainsbury's plain poppadoms 64g",
+   "note": "",
+   "price": 1.5,
+   "aisle": "Extras (Sainsbury's)"
+  },
+  {
+   "name": "Sainsbury's mango chutney 240g",
+   "note": "",
+   "price": 1.0,
+   "aisle": "Extras (Sainsbury's)"
+  }
+ ],
+ "n": 2
+}
