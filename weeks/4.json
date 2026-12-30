@@ -27,31 +27,36 @@
    "tip": "Kids' tip: Leave the spring onions off the kids' plates if they're not keen. A little extra sweetcorn goes down well."
   },
   {
-   "name": "Cottage pie with cheesy mash",
-   "info": "45 min · Serves 4",
+   "name": "Moroccan-style lamb cottage pie with sumac carrots and Tenderstem",
+   "info": "40 min · Serves 4",
    "ingredients": [
-    "500g beef mince (12% fat)",
-    "1 onion, finely chopped",
-    "1 carrot, finely diced",
+    "500g lamb mince",
+    "2 brown onions, diced",
+    "4 garlic cloves, chopped",
+    "2 tbsp ras el hanout",
     "1 tbsp plain flour",
-    "1 tbsp tomato puree",
-    "1 beef stock cube made up with 300ml boiling water",
-    "1 tsp dried mixed herbs",
-    "1kg Maris Piper potatoes (half the bag), peeled and chopped",
-    "About 100ml milk",
-    "75g grated mature cheddar",
-    "About 320g frozen peas to serve",
-    "1 tbsp oil, salt and pepper"
+    "2 tbsp tomato puree",
+    "2 beef stock cubes",
+    "30ml Henderson's Relish",
+    "20g flat leaf parsley, roughly chopped (stalks too)",
+    "About 1.2kg Maris Piper potatoes, peeled and chopped",
+    "2 knobs of butter",
+    "6 carrots, quartered lengthways",
+    "2 tsp ground sumac",
+    "Up to 2 tsp crushed chillies (optional)",
+    "330g Tenderstem broccoli",
+    "Oil and salt"
    ],
    "method": [
-    "Boil the potatoes in salted water for 15 to 18 minutes until soft. Heat the oven to 200°C (180°C fan).",
-    "Meanwhile, heat the oil in a large pan. Fry the onion and carrot for 5 minutes, then add the mince and cook for 5 to 6 minutes until browned.",
-    "Stir in the flour and tomato puree for 1 minute, then add the stock and herbs. Simmer for 10 minutes until thick and glossy. Season.",
-    "Drain the potatoes and mash with the milk and half the cheese. Season.",
-    "Spoon the mince into an ovenproof dish, top with the mash, rough it up with a fork and scatter over the rest of the cheese.",
-    "Bake for 20 minutes until golden and bubbling. Cook the peas for 3 minutes and serve."
+    "Heat the oven to 220°C (200°C fan). Boil the potatoes in salted water for 12 to 15 minutes until tender, then drain and leave to steam dry.",
+    "Toss the carrots on a lined tray with a little oil, the sumac, a pinch of salt and half the chilli flakes if using. Roast for 25 to 30 minutes until tender and a little charred.",
+    "Meanwhile, fry the onion and garlic in a little oil with a pinch of salt over a medium heat for 3 to 4 minutes until soft.",
+    "Turn the heat up and brown the lamb for 3 to 4 minutes. While it browns, dissolve the stock cubes and tomato puree in 400ml boiling water and stir in the Henderson's Relish.",
+    "Turn the heat down, stir in the ras el hanout and flour for 1 to 2 minutes, then pour in the stock with half the parsley. Bring to the boil, then simmer for 3 to 4 minutes until thickened.",
+    "Mash the potatoes with the butter and a pinch of salt. Spoon the lamb into an ovenproof dish, top with the mash and sprinkle over the rest of the chilli flakes if using. Bake for 18 to 20 minutes until golden and bubbling.",
+    "For the last 4 minutes, boil or steam the Tenderstem until just tender. Serve the pie with the carrots and broccoli, with the rest of the parsley scattered over the carrots."
    ],
-   "tip": "Kids' tip: Let them rough up the mash with a fork before it goes in the oven. Leftovers reheat well."
+   "tip": "Kids' tip: Leave the chilli flakes off the kids' side of the tray and the pie, and add them to the grown-ups' plates instead. Recipe based on Gousto's Moroccan-style lamb cottage pie, doubled to serve 4."
   },
   {
    "name": "Turkey meatball subs",
@@ -79,7 +84,7 @@
    "name": "Crispy fish goujons with air fryer chips and peas",
    "info": "35 min · Serves 4",
    "ingredients": [
-    "1kg Maris Piper potatoes (half the bag), cut into chips",
+    "The rest of the Maris Piper bag (about 800g), cut into chips",
     "360g skinless cod fillets, cut into strips",
     "2 tbsp plain flour",
     "1 egg, beaten",
@@ -196,15 +201,63 @@
    "aisle": "Snacks"
   },
   {
+   "name": "Garlic bulb x 1",
+   "note": "Lamb pie, fried rice and meatball subs (7 cloves)",
+   "price": 0.22,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Spring onions bunch",
+   "note": "Egg fried rice",
+   "price": 0.69,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Maris Piper potatoes 2kg",
+   "note": "Lamb pie mash and chips",
+   "price": 1.8,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Mixed leaf salad 90g",
+   "note": "Meatball subs",
+   "price": 1.0,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Brown onions x 2 (loose)",
+   "note": "Lamb cottage pie. Approx. price, sold by weight",
+   "price": 0.3,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Carrots 1kg",
+   "note": "Lamb pie sumac carrots (6 carrots)",
+   "price": 0.69,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Tenderstem broccoli 330g",
+   "note": "Lamb cottage pie",
+   "price": 2.5,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Flat leaf parsley 30g",
+   "note": "Lamb cottage pie",
+   "price": 0.55,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "White sub rolls 4 pack",
+   "note": "Meatball subs",
+   "price": 1.55,
+   "aisle": "Bakery"
+  },
+  {
    "name": "Chicken breast fillets 640g",
    "note": "Egg fried rice",
    "price": 4.62,
-   "aisle": "Meat & fish"
-  },
-  {
-   "name": "Beef mince 12% fat 500g",
-   "note": "Cottage pie",
-   "price": 4.75,
    "aisle": "Meat & fish"
   },
   {
@@ -220,46 +273,10 @@
    "aisle": "Meat & fish"
   },
   {
-   "name": "Brown onion x 1 (loose)",
-   "note": "Cottage pie. Approx. price, sold by weight",
-   "price": 0.15,
-   "aisle": "Fruit & veg"
-  },
-  {
-   "name": "Carrot x 1 (loose)",
-   "note": "Cottage pie. Approx. price, sold by weight",
-   "price": 0.1,
-   "aisle": "Fruit & veg"
-  },
-  {
-   "name": "Garlic bulb x 1",
-   "note": "Fried rice and meatball subs (3 cloves)",
-   "price": 0.22,
-   "aisle": "Fruit & veg"
-  },
-  {
-   "name": "Spring onions bunch",
-   "note": "Egg fried rice",
-   "price": 0.69,
-   "aisle": "Fruit & veg"
-  },
-  {
-   "name": "Maris Piper potatoes 2kg",
-   "note": "Cottage pie mash and chips",
-   "price": 1.8,
-   "aisle": "Fruit & veg"
-  },
-  {
-   "name": "Mixed leaf salad 90g",
-   "note": "Meatball subs",
-   "price": 1.0,
-   "aisle": "Fruit & veg"
-  },
-  {
-   "name": "Grated mature cheddar 250g",
-   "note": "Cottage pie",
-   "price": 2.55,
-   "aisle": "Dairy & chilled"
+   "name": "New Zealand lamb mince 500g",
+   "note": "Lamb cottage pie",
+   "price": 5.5,
+   "aisle": "Meat & fish"
   },
   {
    "name": "Grated mozzarella 250g",
@@ -268,16 +285,10 @@
    "aisle": "Dairy & chilled"
   },
   {
-   "name": "White sub rolls 4 pack",
-   "note": "Meatball subs",
-   "price": 1.55,
-   "aisle": "Bakery"
-  },
-  {
-   "name": "Frozen garden peas (about 900g)",
-   "note": "Fried rice, pie and fish. Approx. price",
-   "price": 1.6,
-   "aisle": "Frozen"
+   "name": "Salted butter 250g",
+   "note": "Lamb pie mash",
+   "price": 1.99,
+   "aisle": "Dairy & chilled"
   },
   {
    "name": "Microwave basmati rice x 3",
@@ -299,13 +310,13 @@
   },
   {
    "name": "Tomato puree 200g",
-   "note": "Cottage pie",
+   "note": "Lamb pie",
    "price": 0.59,
    "aisle": "Cupboard"
   },
   {
    "name": "Beef stock cubes",
-   "note": "Cottage pie",
+   "note": "Lamb pie",
    "price": 1.1,
    "aisle": "Cupboard"
   },
@@ -317,13 +328,13 @@
   },
   {
    "name": "Dried mixed herbs",
-   "note": "Cottage pie and meatball subs",
+   "note": "Meatball subs",
    "price": 1.1,
    "aisle": "Cupboard"
   },
   {
    "name": "Plain flour 500g",
-   "note": "Cottage pie and fish",
+   "note": "Lamb pie and fish",
    "price": 0.45,
    "aisle": "Cupboard"
   },
@@ -356,6 +367,36 @@
    "note": "",
    "price": 1.45,
    "aisle": "Cupboard"
+  },
+  {
+   "name": "Ras el hanout 45g",
+   "note": "Lamb cottage pie",
+   "price": 2.5,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Ground sumac 45g",
+   "note": "Lamb pie carrots",
+   "price": 1.45,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Crushed chillies 32g",
+   "note": "Lamb pie (optional)",
+   "price": 1.15,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Henderson's Relish 284ml",
+   "note": "Lamb cottage pie",
+   "price": 2.2,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Frozen garden peas (about 900g)",
+   "note": "Fried rice and fish. Approx. price",
+   "price": 1.6,
+   "aisle": "Frozen"
   }
  ]
 }
