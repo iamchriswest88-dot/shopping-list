@@ -310,6 +310,17 @@ async function addWeek(w,isCurrent,b){
     if(m.error){b.disabled=false;b.textContent=label;fail();return}
     lastWeek=w.week;
   }
+  // Replace any items already added for this week (or a week it replaces), keeping ticks by name.
+  const ids=[w.week,...(Array.isArray(w.replaces)?w.replaces:[])].map(x=>String(x||"").slice(0,60)).filter(Boolean);
+  if(ids.length){
+    const prev=await sb.from("shopping_items").select(needsSetup?"id,name,ticked":"id,name,ticked,have").in("week",ids);
+    if(!prev.error&&prev.data&&prev.data.length){
+      const st={};prev.data.forEach(r=>{st[r.name.toLowerCase()]=r});
+      rows.forEach(r=>{const o=st[r.name.toLowerCase()];if(o){r.ticked=!!o.ticked;if(!needsSetup)r.have=!!o.have}});
+      const d=await sb.from("shopping_items").delete().in("id",prev.data.map(r=>r.id));
+      if(d.error){b.disabled=false;b.textContent=label;fail();return}
+    }
+  }
   const {error}=await sb.from("shopping_items").insert(rows);
   b.disabled=false;b.textContent=label;
   if(error){say("Couldn't add the week's items. Try again.");if(isCurrent){await sb.from("shopping_meta").upsert({key:"last_week",value:""});lastWeek="";}}
@@ -320,7 +331,7 @@ $("weekBtn").onclick=()=>addWeek(week,true,$("weekBtn"));
 $("addShown").onclick=()=>{
   if(!shown)return;
   const isCurrent=week&&shown.n===week.n;
-  if(!confirm(`Add Week ${shown.n}'s ${shown.items.length} items to the shopping list?`))return;
+  if(!confirm(`Add Week ${shown.n}'s ${shown.items.length} items to the shopping list? Any Week ${shown.n} items already on it will be replaced (ticks are kept).`))return;
   addWeek(shown,isCurrent,$("addShown"));
 };
 

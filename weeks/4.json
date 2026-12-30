@@ -1,5 +1,5 @@
 {
- "week": "2027-01-week4",
+ "week": "2027-01-week4b",
  "n": 4,
  "title": "Week 4 dinners (4 days)",
  "meals": [
@@ -411,5 +411,8 @@
    "price": 1.6,
    "aisle": "Frozen"
   }
+ ],
+ "replaces": [
+  "2027-01-week4"
  ]
 }
