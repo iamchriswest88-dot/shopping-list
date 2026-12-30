@@ -4,55 +4,54 @@
  "title": "Week 4 dinners (4 days)",
  "meals": [
   {
-   "name": "Mild beef chilli con carne with rice",
-   "info": "35 min · Serves 4",
+   "name": "Chicken and veg egg fried rice",
+   "info": "25 min · Serves 4",
+   "ingredients": [
+    "640g chicken breast, diced small",
+    "3 packets microwave basmati rice",
+    "3 eggs, beaten",
+    "200g frozen peas",
+    "198g tin sweetcorn, drained",
+    "4 spring onions, sliced",
+    "2 garlic cloves, crushed",
+    "3 tbsp light soy sauce",
+    "2 tbsp oil"
+   ],
+   "method": [
+    "Heat 1 tbsp oil in a large frying pan or wok over a high heat. Fry the chicken for 6 to 8 minutes until golden and cooked through. Tip onto a plate.",
+    "Add the rest of the oil, then the garlic and most of the spring onions, and stir for 30 seconds.",
+    "Pour in the eggs and stir gently for about 1 minute until just set, breaking them into small pieces.",
+    "Squeeze the rice packets to break up the grains, then tip the rice into the pan with the peas and sweetcorn. Stir-fry for 4 to 5 minutes until everything is piping hot.",
+    "Return the chicken, add the soy sauce and toss together for 1 minute. Scatter over the rest of the spring onions to serve."
+   ],
+   "tip": "Kids' tip: Leave the spring onions off the kids' plates if they're not keen. A little extra sweetcorn goes down well."
+  },
+  {
+   "name": "Cottage pie with cheesy mash",
+   "info": "45 min · Serves 4",
    "ingredients": [
     "500g beef mince (12% fat)",
     "1 onion, finely chopped",
-    "1 red pepper, diced",
-    "2 garlic cloves, crushed",
-    "1 to 2 tsp mild chilli powder",
-    "400g tin chopped tomatoes",
-    "400g tin red kidney beans, drained and rinsed",
-    "1 tbsp tomato puree",
-    "1 beef stock cube",
-    "2 packets microwave basmati rice",
-    "Grated cheddar and soured cream to serve",
-    "1 tbsp oil, salt and pepper"
-   ],
-   "method": [
-    "Heat the oil in a large pan over a medium heat. Fry the onion and pepper for 5 minutes until soft.",
-    "Add the garlic and chilli powder and cook for 1 minute.",
-    "Turn the heat up, add the mince and cook for 5 to 6 minutes, breaking it up, until browned all over.",
-    "Stir in the chopped tomatoes, tomato puree, kidney beans and the stock cube crumbled into 150ml boiling water.",
-    "Simmer gently for 15 to 20 minutes, stirring now and then, until thick. Season to taste.",
-    "Microwave the rice as the packets say. Serve the chilli on the rice with grated cheese and a spoonful of soured cream."
-   ],
-   "tip": "Kids' tip: Start with 1 tsp of chilli powder. You can stir a little more into the grown-ups' bowls at the end."
-  },
-  {
-   "name": "Creamy chicken and leek pie",
-   "info": "40 min · Serves 4",
-   "ingredients": [
-    "640g chicken breast, diced",
-    "1 leek, trimmed, washed and sliced",
+    "1 carrot, finely diced",
     "1 tbsp plain flour",
-    "1 chicken stock cube made up with 200ml boiling water",
-    "300ml lighter crème fraîche",
-    "320g sheet ready-rolled puff pastry",
-    "1 egg, beaten",
+    "1 tbsp tomato puree",
+    "1 beef stock cube made up with 300ml boiling water",
+    "1 tsp dried mixed herbs",
+    "1kg Maris Piper potatoes (half the bag), peeled and chopped",
+    "About 100ml milk",
+    "75g grated mature cheddar",
     "About 320g frozen peas to serve",
     "1 tbsp oil, salt and pepper"
    ],
    "method": [
-    "Heat the oven to 200°C (180°C fan). Take the pastry out of the fridge.",
-    "Heat the oil in a large pan over a medium-high heat. Fry the chicken for 5 minutes until sealed all over. Add the leek and cook for 5 minutes until soft.",
-    "Stir in the flour for 1 minute, then slowly stir in the stock, then the crème fraîche. Simmer for 3 to 4 minutes until thick. Season.",
-    "Tip the filling into an ovenproof dish about 25cm across. Unroll the pastry over the top, trim the edges, press them onto the dish and cut a small slit in the middle. Brush with the beaten egg.",
-    "Bake for 20 to 25 minutes until the pastry is puffed and golden and the filling is bubbling hot.",
-    "Cook the peas in boiling water for 3 minutes, drain and serve with the pie."
+    "Boil the potatoes in salted water for 15 to 18 minutes until soft. Heat the oven to 200°C (180°C fan).",
+    "Meanwhile, heat the oil in a large pan. Fry the onion and carrot for 5 minutes, then add the mince and cook for 5 to 6 minutes until browned.",
+    "Stir in the flour and tomato puree for 1 minute, then add the stock and herbs. Simmer for 10 minutes until thick and glossy. Season.",
+    "Drain the potatoes and mash with the milk and half the cheese. Season.",
+    "Spoon the mince into an ovenproof dish, top with the mash, rough it up with a fork and scatter over the rest of the cheese.",
+    "Bake for 20 minutes until golden and bubbling. Cook the peas for 3 minutes and serve."
    ],
-   "tip": "Kids' tip: Let them brush the pastry with the egg and cut out a shape for the top from the trimmings."
+   "tip": "Kids' tip: Let them rough up the mash with a fork before it goes in the oven. Leftovers reheat well."
   },
   {
    "name": "Turkey meatball subs",
@@ -197,15 +196,15 @@
    "aisle": "Snacks"
   },
   {
-   "name": "Beef mince 12% fat 500g",
-   "note": "Chilli",
-   "price": 4.75,
+   "name": "Chicken breast fillets 640g",
+   "note": "Egg fried rice",
+   "price": 4.62,
    "aisle": "Meat & fish"
   },
   {
-   "name": "Chicken breast fillets 640g",
-   "note": "Chicken and leek pie",
-   "price": 4.62,
+   "name": "Beef mince 12% fat 500g",
+   "note": "Cottage pie",
+   "price": 4.75,
    "aisle": "Meat & fish"
   },
   {
@@ -222,31 +221,31 @@
   },
   {
    "name": "Brown onion x 1 (loose)",
-   "note": "Chilli. Approx. price, sold by weight",
+   "note": "Cottage pie. Approx. price, sold by weight",
    "price": 0.15,
    "aisle": "Fruit & veg"
   },
   {
-   "name": "Red pepper x 1 (loose)",
-   "note": "Chilli",
-   "price": 0.7,
+   "name": "Carrot x 1 (loose)",
+   "note": "Cottage pie. Approx. price, sold by weight",
+   "price": 0.1,
    "aisle": "Fruit & veg"
   },
   {
    "name": "Garlic bulb x 1",
-   "note": "Chilli and meatball subs (3 cloves)",
+   "note": "Fried rice and meatball subs (3 cloves)",
    "price": 0.22,
    "aisle": "Fruit & veg"
   },
   {
-   "name": "Leek x 1 (loose)",
-   "note": "Chicken and leek pie. Approx. price, sold by weight",
-   "price": 0.75,
+   "name": "Spring onions bunch",
+   "note": "Egg fried rice",
+   "price": 0.69,
    "aisle": "Fruit & veg"
   },
   {
    "name": "Maris Piper potatoes 2kg",
-   "note": "Chips (uses about half)",
+   "note": "Cottage pie mash and chips",
    "price": 1.8,
    "aisle": "Fruit & veg"
   },
@@ -258,26 +257,8 @@
   },
   {
    "name": "Grated mature cheddar 250g",
-   "note": "Chilli",
+   "note": "Cottage pie",
    "price": 2.55,
-   "aisle": "Dairy & chilled"
-  },
-  {
-   "name": "Soured cream 300ml",
-   "note": "Chilli",
-   "price": 0.85,
-   "aisle": "Dairy & chilled"
-  },
-  {
-   "name": "Lighter crème fraîche 300ml",
-   "note": "Chicken and leek pie",
-   "price": 0.75,
-   "aisle": "Dairy & chilled"
-  },
-  {
-   "name": "Ready-rolled puff pastry sheet 320g",
-   "note": "Chicken and leek pie",
-   "price": 1.4,
    "aisle": "Dairy & chilled"
   },
   {
@@ -294,49 +275,37 @@
   },
   {
    "name": "Frozen garden peas (about 900g)",
-   "note": "Pie and fish. Approx. price",
+   "note": "Fried rice, pie and fish. Approx. price",
    "price": 1.6,
    "aisle": "Frozen"
   },
   {
-   "name": "Chopped tomatoes 400g",
-   "note": "Chilli",
-   "price": 0.47,
+   "name": "Microwave basmati rice x 3",
+   "note": "Egg fried rice",
+   "price": 1.65,
    "aisle": "Cupboard"
   },
   {
-   "name": "Red kidney beans in water 400g",
-   "note": "Chilli",
-   "price": 0.39,
+   "name": "Sweetcorn 198g tin",
+   "note": "Egg fried rice",
+   "price": 0.3,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Light soy sauce 150ml",
+   "note": "Egg fried rice",
+   "price": 0.55,
    "aisle": "Cupboard"
   },
   {
    "name": "Tomato puree 200g",
-   "note": "Chilli",
+   "note": "Cottage pie",
    "price": 0.59,
    "aisle": "Cupboard"
   },
   {
-   "name": "Mild chilli powder 44g",
-   "note": "Chilli",
-   "price": 1.1,
-   "aisle": "Cupboard"
-  },
-  {
    "name": "Beef stock cubes",
-   "note": "Chilli",
-   "price": 1.1,
-   "aisle": "Cupboard"
-  },
-  {
-   "name": "Chicken stock cubes",
-   "note": "Chicken and leek pie",
-   "price": 1.1,
-   "aisle": "Cupboard"
-  },
-  {
-   "name": "Microwave basmati rice x 2",
-   "note": "Chilli",
+   "note": "Cottage pie",
    "price": 1.1,
    "aisle": "Cupboard"
   },
@@ -348,13 +317,13 @@
   },
   {
    "name": "Dried mixed herbs",
-   "note": "Meatball subs",
+   "note": "Cottage pie and meatball subs",
    "price": 1.1,
    "aisle": "Cupboard"
   },
   {
    "name": "Plain flour 500g",
-   "note": "Pie and fish",
+   "note": "Cottage pie and fish",
    "price": 0.45,
    "aisle": "Cupboard"
   },
