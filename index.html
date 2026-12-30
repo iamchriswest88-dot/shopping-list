@@ -236,14 +236,14 @@ async function load(){
 async function resetToEssentials(id){
   const m=await sb.from("shopping_meta").select("value").eq("key","reset").maybeSingle();
   if(m.error||(m.data&&m.data.value===id))return;
-  const u=await sb.from("shopping_meta").upsert({key:"reset",value:id});
-  if(u.error)return;
   const all=await sb.from("shopping_items").select("id");
   if(all.error)return;
   if(all.data.length){const d=await sb.from("shopping_items").delete().in("id",all.data.map(r=>r.id));if(d.error){fail();return}}
   const base=Date.now();
   const rows=week.items.filter(i=>/^Essentials/.test(i.note||"")).map((i,k)=>({name:String(i.name).slice(0,120),note:String(i.note||"").slice(0,120),price:Math.min(999,Math.max(0,Number(i.price)||0)),aisle:String(i.aisle||"Other").slice(0,60),ticked:false,sort:base+k,week:String(week.week||"").slice(0,60)}));
   if(rows.length){const r=await sb.from("shopping_items").insert(rows);if(r.error){fail();return}}
+  // Only mark the reset done once it has worked, so a failed try runs again next time.
+  await sb.from("shopping_meta").upsert({key:"reset",value:id});
   await sb.from("shopping_meta").upsert({key:"last_week",value:""});lastWeek="";
   say(`List reset to ${rows.length} essentials.`);load();
 }
