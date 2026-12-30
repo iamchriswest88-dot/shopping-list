@@ -1,0 +1,392 @@
+{
+ "week": "2027-01-week4",
+ "n": 4,
+ "title": "Week 4 dinners (4 days)",
+ "meals": [
+  {
+   "name": "Mild beef chilli con carne with rice",
+   "info": "35 min · Serves 4",
+   "ingredients": [
+    "500g beef mince (12% fat)",
+    "1 onion, finely chopped",
+    "1 red pepper, diced",
+    "2 garlic cloves, crushed",
+    "1 to 2 tsp mild chilli powder",
+    "400g tin chopped tomatoes",
+    "400g tin red kidney beans, drained and rinsed",
+    "1 tbsp tomato puree",
+    "1 beef stock cube",
+    "2 packets microwave basmati rice",
+    "Grated cheddar and soured cream to serve",
+    "1 tbsp oil, salt and pepper"
+   ],
+   "method": [
+    "Heat the oil in a large pan over a medium heat. Fry the onion and pepper for 5 minutes until soft.",
+    "Add the garlic and chilli powder and cook for 1 minute.",
+    "Turn the heat up, add the mince and cook for 5 to 6 minutes, breaking it up, until browned all over.",
+    "Stir in the chopped tomatoes, tomato puree, kidney beans and the stock cube crumbled into 150ml boiling water.",
+    "Simmer gently for 15 to 20 minutes, stirring now and then, until thick. Season to taste.",
+    "Microwave the rice as the packets say. Serve the chilli on the rice with grated cheese and a spoonful of soured cream."
+   ],
+   "tip": "Kids' tip: Start with 1 tsp of chilli powder. You can stir a little more into the grown-ups' bowls at the end."
+  },
+  {
+   "name": "Creamy chicken and leek pie",
+   "info": "40 min · Serves 4",
+   "ingredients": [
+    "640g chicken breast, diced",
+    "1 leek, trimmed, washed and sliced",
+    "1 tbsp plain flour",
+    "1 chicken stock cube made up with 200ml boiling water",
+    "300ml lighter crème fraîche",
+    "320g sheet ready-rolled puff pastry",
+    "1 egg, beaten",
+    "About 320g frozen peas to serve",
+    "1 tbsp oil, salt and pepper"
+   ],
+   "method": [
+    "Heat the oven to 200°C (180°C fan). Take the pastry out of the fridge.",
+    "Heat the oil in a large pan over a medium-high heat. Fry the chicken for 5 minutes until sealed all over. Add the leek and cook for 5 minutes until soft.",
+    "Stir in the flour for 1 minute, then slowly stir in the stock, then the crème fraîche. Simmer for 3 to 4 minutes until thick. Season.",
+    "Tip the filling into an ovenproof dish about 25cm across. Unroll the pastry over the top, trim the edges, press them onto the dish and cut a small slit in the middle. Brush with the beaten egg.",
+    "Bake for 20 to 25 minutes until the pastry is puffed and golden and the filling is bubbling hot.",
+    "Cook the peas in boiling water for 3 minutes, drain and serve with the pie."
+   ],
+   "tip": "Kids' tip: Let them brush the pastry with the egg and cut out a shape for the top from the trimmings."
+  },
+  {
+   "name": "Turkey meatball subs",
+   "info": "25 min · Serves 4",
+   "ingredients": [
+    "12 turkey meatballs (400g pack)",
+    "500g passata",
+    "1 garlic clove, crushed",
+    "1 tsp dried mixed herbs",
+    "4 white sub rolls",
+    "125g grated mozzarella (half the bag)",
+    "90g bag mixed leaf salad",
+    "1 tbsp oil, salt and pepper"
+   ],
+   "method": [
+    "Heat the oil in a large frying pan over a medium heat. Brown the meatballs for 6 to 8 minutes, turning often.",
+    "Add the garlic for 30 seconds, then pour in the passata and add the herbs.",
+    "Simmer for 10 minutes, turning the meatballs now and then, until the sauce is thick and the meatballs are cooked through with no pink in the middle. Season.",
+    "Heat the grill. Split the rolls, fill each with 3 meatballs and some sauce, and top with mozzarella.",
+    "Grill for 2 to 3 minutes until the cheese has melted. Serve with the salad."
+   ],
+   "tip": "Kids' tip: Halve the meatballs for little ones so the subs are easier to bite."
+  },
+  {
+   "name": "Crispy fish goujons with air fryer chips and peas",
+   "info": "35 min · Serves 4",
+   "ingredients": [
+    "1kg Maris Piper potatoes (half the bag), cut into chips",
+    "360g skinless cod fillets, cut into strips",
+    "2 tbsp plain flour",
+    "1 egg, beaten",
+    "100g panko breadcrumbs",
+    "About 320g frozen peas",
+    "Tomato ketchup to serve",
+    "2 tbsp oil, salt and pepper"
+   ],
+   "method": [
+    "Toss the chips in 1 tbsp oil and a pinch of salt. Air fry at 200°C for 20 to 25 minutes, shaking every 5 to 8 minutes, until golden and soft inside.",
+    "Meanwhile, put the flour, egg and panko in three shallow bowls. Coat each strip of fish in flour, then egg, then panko.",
+    "When the chips are done, keep them warm in a low oven (about 100°C). Put the goujons in the air fryer in one layer and drizzle with the rest of the oil.",
+    "Air fry the goujons at 200°C for 8 to 10 minutes, turning halfway, until golden and the fish flakes easily.",
+    "Cook the peas in boiling water for 3 minutes, drain and serve everything with ketchup."
+   ],
+   "tip": "Air fryer tip: With two baskets, cook the chips in one and add the goujons to the other for the last 10 minutes. Kids' tip: they can do the dipping, but wash hands after touching raw fish."
+  }
+ ],
+ "items": [
+  {
+   "name": "Müller Corner yoghurts 6 x 124g",
+   "note": "Essentials",
+   "price": 4.0,
+   "aisle": "Dairy & chilled"
+  },
+  {
+   "name": "Large free range eggs 12 pack",
+   "note": "Essentials",
+   "price": 3.3,
+   "aisle": "Dairy & chilled"
+  },
+  {
+   "name": "Satay chicken skewers, ready to eat",
+   "note": "Essentials",
+   "price": 4.0,
+   "aisle": "Meat & fish"
+  },
+  {
+   "name": "Cadbury Fingers snack pack",
+   "note": "Essentials",
+   "price": 1.25,
+   "aisle": "Snacks"
+  },
+  {
+   "name": "Oreo lunchbox snack pack",
+   "note": "Essentials",
+   "price": 1.25,
+   "aisle": "Snacks"
+  },
+  {
+   "name": "Soft medium sliced white loaf 800g",
+   "note": "Essentials",
+   "price": 0.74,
+   "aisle": "Bakery"
+  },
+  {
+   "name": "Plain bagels 5 pack",
+   "note": "Essentials",
+   "price": 0.99,
+   "aisle": "Bakery"
+  },
+  {
+   "name": "Waffle Amour toasting waffles 8 pack × 2",
+   "note": "Essentials · £1.65 each",
+   "price": 3.3,
+   "aisle": "Bakery"
+  },
+  {
+   "name": "Hazelnut chocolate spread 400g",
+   "note": "Essentials",
+   "price": 1.65,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Sainsbury's variety multipack crisps 22 x 25g × 2",
+   "note": "Essentials",
+   "price": 5.84,
+   "aisle": "Snacks"
+  },
+  {
+   "name": "Instant noodles multipack",
+   "note": "Essentials",
+   "price": 6.0,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Sainsbury's semi skimmed milk 4 pint",
+   "note": "Essentials",
+   "price": 1.75,
+   "aisle": "Dairy & chilled"
+  },
+  {
+   "name": "Sainsbury's strawberries 400g",
+   "note": "Essentials",
+   "price": 2.5,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Sainsbury's satsumas 600g",
+   "note": "Essentials",
+   "price": 1.5,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Bananas, loose (about 1kg)",
+   "note": "Essentials · Approx. price",
+   "price": 0.95,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Sainsbury's lightly salted wholegrain rice cakes 135g",
+   "note": "Essentials",
+   "price": 0.95,
+   "aisle": "Snacks"
+  },
+  {
+   "name": "Beef mince 12% fat 500g",
+   "note": "Chilli",
+   "price": 4.75,
+   "aisle": "Meat & fish"
+  },
+  {
+   "name": "Chicken breast fillets 640g",
+   "note": "Chicken and leek pie",
+   "price": 4.62,
+   "aisle": "Meat & fish"
+  },
+  {
+   "name": "Turkey meatballs x 12 (400g)",
+   "note": "Meatball subs",
+   "price": 3.9,
+   "aisle": "Meat & fish"
+  },
+  {
+   "name": "Skinless & boneless cod fillets 360g",
+   "note": "Fish goujons",
+   "price": 7.75,
+   "aisle": "Meat & fish"
+  },
+  {
+   "name": "Brown onion x 1 (loose)",
+   "note": "Chilli. Approx. price, sold by weight",
+   "price": 0.15,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Red pepper x 1 (loose)",
+   "note": "Chilli",
+   "price": 0.7,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Garlic bulb x 1",
+   "note": "Chilli and meatball subs (3 cloves)",
+   "price": 0.22,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Leek x 1 (loose)",
+   "note": "Chicken and leek pie. Approx. price, sold by weight",
+   "price": 0.75,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Maris Piper potatoes 2kg",
+   "note": "Chips (uses about half)",
+   "price": 1.8,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Mixed leaf salad 90g",
+   "note": "Meatball subs",
+   "price": 1.0,
+   "aisle": "Fruit & veg"
+  },
+  {
+   "name": "Grated mature cheddar 250g",
+   "note": "Chilli",
+   "price": 2.55,
+   "aisle": "Dairy & chilled"
+  },
+  {
+   "name": "Soured cream 300ml",
+   "note": "Chilli",
+   "price": 0.85,
+   "aisle": "Dairy & chilled"
+  },
+  {
+   "name": "Lighter crème fraîche 300ml",
+   "note": "Chicken and leek pie",
+   "price": 0.75,
+   "aisle": "Dairy & chilled"
+  },
+  {
+   "name": "Ready-rolled puff pastry sheet 320g",
+   "note": "Chicken and leek pie",
+   "price": 1.4,
+   "aisle": "Dairy & chilled"
+  },
+  {
+   "name": "Grated mozzarella 250g",
+   "note": "Meatball subs",
+   "price": 2.55,
+   "aisle": "Dairy & chilled"
+  },
+  {
+   "name": "White sub rolls 4 pack",
+   "note": "Meatball subs",
+   "price": 1.55,
+   "aisle": "Bakery"
+  },
+  {
+   "name": "Frozen garden peas (about 900g)",
+   "note": "Pie and fish. Approx. price",
+   "price": 1.6,
+   "aisle": "Frozen"
+  },
+  {
+   "name": "Chopped tomatoes 400g",
+   "note": "Chilli",
+   "price": 0.47,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Red kidney beans in water 400g",
+   "note": "Chilli",
+   "price": 0.39,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Tomato puree 200g",
+   "note": "Chilli",
+   "price": 0.59,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Mild chilli powder 44g",
+   "note": "Chilli",
+   "price": 1.1,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Beef stock cubes",
+   "note": "Chilli",
+   "price": 1.1,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Chicken stock cubes",
+   "note": "Chicken and leek pie",
+   "price": 1.1,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Microwave basmati rice x 2",
+   "note": "Chilli",
+   "price": 1.1,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Passata 500g",
+   "note": "Meatball subs",
+   "price": 0.45,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Dried mixed herbs",
+   "note": "Meatball subs",
+   "price": 1.1,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Plain flour 500g",
+   "note": "Pie and fish",
+   "price": 0.45,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Panko breadcrumbs 100g",
+   "note": "Fish goujons",
+   "price": 1.4,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Tomato ketchup 460g",
+   "note": "Fish goujons",
+   "price": 0.95,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Sunflower oil 1L",
+   "note": "Cooking oil for every meal",
+   "price": 1.49,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Table salt 750g",
+   "note": "",
+   "price": 0.75,
+   "aisle": "Cupboard"
+  },
+  {
+   "name": "Ground black pepper 48g",
+   "note": "",
+   "price": 1.45,
+   "aisle": "Cupboard"
+  }
+ ]
+}
