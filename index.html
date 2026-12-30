@@ -232,6 +232,21 @@ async function load(){
   if(!r2.error)lastWeek=r2.data?r2.data.value:null;
   loaded=true;say("");render();
 }
+// One-off reset, set by "reset" in weeks/index.json: clears the list back to this week's essentials.
+async function resetToEssentials(id){
+  const m=await sb.from("shopping_meta").select("value").eq("key","reset").maybeSingle();
+  if(m.error||(m.data&&m.data.value===id))return;
+  const u=await sb.from("shopping_meta").upsert({key:"reset",value:id});
+  if(u.error)return;
+  const all=await sb.from("shopping_items").select("id");
+  if(all.error)return;
+  if(all.data.length){const d=await sb.from("shopping_items").delete().in("id",all.data.map(r=>r.id));if(d.error){fail();return}}
+  const base=Date.now();
+  const rows=week.items.filter(i=>/^Essentials/.test(i.note||"")).map((i,k)=>({name:String(i.name).slice(0,120),note:String(i.note||"").slice(0,120),price:Math.min(999,Math.max(0,Number(i.price)||0)),aisle:String(i.aisle||"Other").slice(0,60),ticked:false,sort:base+k,week:String(week.week||"").slice(0,60)}));
+  if(rows.length){const r=await sb.from("shopping_items").insert(rows);if(r.error){fail();return}}
+  await sb.from("shopping_meta").upsert({key:"last_week",value:""});lastWeek="";
+  say(`List reset to ${rows.length} essentials.`);load();
+}
 const fail=()=>{say("That didn't save. Check your connection and try again.");load()};
 
 list.addEventListener("click",async e=>{
@@ -342,6 +357,7 @@ fetch("weeks/index.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(as
   const cur=Number(ix.current)||weekNums[weekNums.length-1];
   try{week=await getWeek(cur)}catch(e){week=null}
   await showWeek(Math.max(0,weekNums.indexOf(cur)));
+  if(ix.reset&&week&&sb)await resetToEssentials(String(ix.reset).slice(0,60));
   renderBanner();
 }).catch(()=>renderMeals());
 
